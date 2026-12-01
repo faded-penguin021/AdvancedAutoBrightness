@@ -1,9 +1,56 @@
-<TaskerData sr="" dvi="1" tv="6.7.7-rc">
+<TaskerData sr="" dvi="1" tv="6.8.0-beta">
 	<dmetric>1440.0,3168.0</dmetric>
+	<Profile sr="prof107" ve="2">
+		<cdate>1792071854854</cdate>
+		<clp>true</clp>
+		<edate>1792390355616</edate>
+		<flags>8</flags>
+		<id>107</id>
+		<limit>true</limit>
+		<mid0>104</mid0>
+		<nme>High Brightness Updates</nme>
+		<State sr="con0" ve="2">
+			<code>165</code>
+			<ConditionList sr="if">
+				<bool0>And</bool0>
+				<bool1>And</bool1>
+				<Condition sr="c0" ve="3">
+					<lhs>%AAB_AdaptiveHandoff</lhs>
+					<op>2</op>
+					<rhs>1</rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%AAB_Service</lhs>
+					<op>2</op>
+					<rhs>On</rhs>
+				</Condition>
+				<Condition sr="c2" ve="3">
+					<lhs>%AAB_Manual_Override</lhs>
+					<op>3</op>
+					<rhs>true</rhs>
+				</Condition>
+			</ConditionList>
+		</State>
+		<Event sr="con1" ve="2">
+			<code>2095</code>
+			<pri>0</pri>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""/&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+			<Str sr="arg1" ve="3">2000</Str>
+		</Event>
+		<State sr="con2" ve="2">
+			<code>123</code>
+			<Int sr="arg0" val="1"/>
+		</State>
+	</Profile>
 	<Profile sr="prof59" ve="2">
 		<cdate>1784028916074</cdate>
 		<clp>true</clp>
-		<edate>1787572791864</edate>
+		<edate>1792390354954</edate>
 		<flags>8</flags>
 		<id>59</id>
 		<mid0>60</mid0>
@@ -34,6 +81,7 @@
 		<edate>1791821101484</edate>
 		<flags>8</flags>
 		<id>753</id>
+		<limit>true</limit>
 		<mid0>585</mid0>
 		<nme>Hibernate (Display Off)</nme>
 		<Event sr="con0" ve="2">
@@ -84,9 +132,11 @@
 	</Profile>
 	<Profile sr="prof755" ve="2">
 		<cdate>1772804411681</cdate>
+		<clp>true</clp>
 		<edate>1792090308325</edate>
 		<flags>8</flags>
 		<id>755</id>
+		<limit>true</limit>
 		<mid0>567</mid0>
 		<nme>Allow Override</nme>
 		<pri>10</pri>
@@ -145,7 +195,7 @@
 	<Profile sr="prof756" ve="2">
 		<cdate>1772804411681</cdate>
 		<clp>true</clp>
-		<edate>1790258679930</edate>
+		<edate>1792390352435</edate>
 		<flags>8</flags>
 		<id>756</id>
 		<mid0>567</mid0>
@@ -193,6 +243,7 @@
 		<edate>1766776341548</edate>
 		<flags>8</flags>
 		<id>757</id>
+		<limit>true</limit>
 		<mid0>584</mid0>
 		<nme>Repost Foreground Notification</nme>
 		<Time sr="con0">
@@ -228,10 +279,10 @@
 	</Profile>
 	<Profile sr="prof758" ve="2">
 		<cdate>1772804411683</cdate>
-		<clp>true</clp>
-		<edate>1791984261250</edate>
+		<edate>1794644180835</edate>
 		<flags>40</flags>
 		<id>758</id>
+		<limit>true</limit>
 		<mid0>90</mid0>
 		<nme>Dynamic Scale Engine</nme>
 		<Time sr="con0">
@@ -249,7 +300,7 @@
 				<bool1>Or</bool1>
 				<bool10>And</bool10>
 				<bool11>Or</bool11>
-				<bool12>And2</bool12>
+				<bool12>And</bool12>
 				<bool13>Or2</bool13>
 				<bool2>And</bool2>
 				<bool3>Or</bool3>
@@ -343,6 +394,7 @@
 		<edate>1792076723437</edate>
 		<flags>8</flags>
 		<id>759</id>
+		<limit>true</limit>
 		<mid0>545</mid0>
 		<mid1>545</mid1>
 		<nme>Proximity Detection</nme>
@@ -359,9 +411,10 @@
 		<cdate>1772804411684</cdate>
 		<cldm>1</cldm>
 		<clp>true</clp>
-		<edate>1791815963666</edate>
+		<edate>1792430781449</edate>
 		<flags>24</flags>
 		<id>760</id>
+		<limit>true</limit>
 		<mid0>554</mid0>
 		<nme>Monitor Ambient Light</nme>
 		<pri>7</pri>
@@ -429,6 +482,7 @@ Values
 		<edate>1792134137400</edate>
 		<flags>8</flags>
 		<id>761</id>
+		<limit>true</limit>
 		<mid0>618</mid0>
 		<nme>Initialize (Display On)</nme>
 		<pri>7</pri>
@@ -442,6 +496,7 @@ Values
 		<edate>1773671202321</edate>
 		<flags>8</flags>
 		<id>762</id>
+		<limit>true</limit>
 		<mid0>43</mid0>
 		<nme>Context: App Changed</nme>
 		<Event sr="con0" ve="2">
@@ -500,6 +555,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 		<edate>1790924333106</edate>
 		<flags>8</flags>
 		<id>763</id>
+		<limit>true</limit>
 		<mid0>43</mid0>
 		<nme>Context: Battery Changed</nme>
 		<Event sr="con0" ve="2">
@@ -541,9 +597,10 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 	<Profile sr="prof764" ve="2">
 		<cdate>1772804411687</cdate>
 		<clp>true</clp>
-		<edate>1782364448619</edate>
+		<edate>1792390349321</edate>
 		<flags>8</flags>
 		<id>764</id>
+		<limit>true</limit>
 		<mid0>43</mid0>
 		<nme>Context: Time Changed</nme>
 		<Time sr="con0">
@@ -585,6 +642,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 		<edate>1781472858010</edate>
 		<flags>8</flags>
 		<id>765</id>
+		<limit>true</limit>
 		<mid0>630</mid0>
 		<mid1>630</mid1>
 		<nme>Context: Location Listener</nme>
@@ -623,6 +681,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 		<edate>1781530526604</edate>
 		<flags>8</flags>
 		<id>766</id>
+		<limit>true</limit>
 		<mid0>631</mid0>
 		<nme>Context: Location Refresher</nme>
 		<Time sr="con0">
@@ -672,6 +731,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 		<edate>1784134360368</edate>
 		<flags>8</flags>
 		<id>767</id>
+		<limit>true</limit>
 		<mid0>43</mid0>
 		<nme>Context: Location Changed</nme>
 		<State sr="con0" ve="2">
@@ -720,6 +780,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 		<edate>1773671193342</edate>
 		<flags>8</flags>
 		<id>768</id>
+		<limit>true</limit>
 		<mid0>43</mid0>
 		<mid1>43</mid1>
 		<nme>Context: WiFi (Dis)connected</nme>
@@ -764,7 +825,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 		<cdate>1772804411690</cdate>
 		<cldm>15</cldm>
 		<clp>true</clp>
-		<edate>1792134141087</edate>
+		<edate>1795467122496</edate>
 		<flags>8</flags>
 		<id>769</id>
 		<mid0>528</mid0>
@@ -820,9 +881,9 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 		<clr>4285625406</clr>
 		<id>b3d0ae31-4c7c-4c5b-91f9-1ff7a4655494</id>
 		<name>Advanced Auto Brightness V3.4</name>
-		<pids>753,754,756,757,759,760,761,762,763,764,769,765,766,767,768,8,59,758,755</pids>
+		<pids>753,754,756,757,759,760,761,762,763,764,769,765,766,767,768,8,59,758,755,107</pids>
 		<scenes>AAB Alpha Graph,AAB Superdimming Settings,AAB Circadian Dimming Graph,AAB Profile,AAB Brightness Graph,AAB Reactivity Settings,AAB Taper Graph,AAB About,AAB Color Filter,AAB Experiment Settings,AAB Misc Settings,AAB Reactivity Graph,AAB Brightness Settings,AAB Menu,AAB Experiment Graph,AAB Power Draw Graph,AAB Chart.Js License,AAB Dimming Graph,AAB User Guide,AAB Debug Scene,AAB Privileged Scene,AAB Hand-off Scene</scenes>
-		<tids>378,379,380,381,382,401,512,524,535,540,541,542,543,545,546,547,548,549,552,553,554,555,556,557,558,559,560,561,562,563,564,565,566,569,570,571,575,576,577,578,579,580,581,583,584,585,586,587,588,589,601,619,620,624,634,635,636,638,639,640,641,643,644,645,646,647,648,649,650,652,653,654,655,657,659,663,692,700,703,705,707,622,623,625,626,628,629,630,631,633,38,105,43,26,60,66,90,592,706,567,39,656,81,91,69,67,528,72,80,82,87,88,89,723,661,396,716,735,686,708,595,608,610,720,598,609,689,711,684,493,97,99,637,714,688,669,530,752,538,537,748,509,712,660,728,665,515,733,732,521,599,734,492,525,621,383,680,737,405,677,412,744,694,481,721,582,736,519,386,527,743,662,517,395,98,729,421,717,690,738,676,604,674,417,709,590,747,704,695,667,615,618,597,603,651,544,594,596,672,722,746,691,526,602,751,523,725,710,742,701,411,465,68,391,685,724,402,719,670,473,687,397,406,698,516,679,531,593,536,696,600,390,658,533,678,407,466,568,605,510,726,534,506,539,511,702,591,683,508,614,500,100,693,713,613,104,671,612,616,529,697,403,749,505,522,715,727,520,730,632,675,718,514,750,102,462,682,513,617,741,740,607,611,699,606,409,384,681,666,490,551,664,739,731,550,532</tids>
+		<tids>378,379,380,381,382,401,512,524,535,540,541,542,543,545,546,547,548,549,552,553,554,555,556,557,558,559,560,561,562,563,564,565,566,569,570,571,575,576,577,578,579,580,581,583,584,585,586,587,588,589,601,619,620,624,634,635,636,638,639,640,641,643,644,645,646,647,648,649,650,652,653,654,655,657,659,663,692,700,703,705,707,622,623,625,626,628,629,630,631,633,38,105,43,26,60,66,90,592,706,567,39,656,81,91,69,67,528,72,80,82,87,88,89,99,98,661,696,698,544,97,551,102,637,582,101,618,103,104,749,421,750,511,384,687,610,662,606,533,68,719,714,729,748,529,744,536,694,680,689,751,395,681,746,490,492,521,517,609,731,683,409,595,602,669,539,462,591,685,390,678,688,721,664,743,604,732,509,752,674,538,465,617,738,500,671,523,514,709,615,407,522,695,702,734,613,660,704,736,520,658,686,611,568,391,722,697,403,473,735,466,594,526,593,740,383,596,519,701,733,505,708,728,742,608,666,412,684,534,730,690,713,741,605,675,481,724,598,603,691,417,597,693,727,720,516,699,711,632,718,508,396,725,616,506,710,676,537,737,621,525,739,726,607,397,667,530,493,723,386,599,513,717,590,672,715,515,100,651,531,527,510,682,716,679,411,406,665,712,612,600,405,402,677,614,670,747,532,550</tids>
 		<tsort>Alpha</tsort>
 		<Kid sr="Kid">
 			<eperm0>android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</eperm0>
@@ -833,7 +894,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 			<pkg>com.tideo.aab</pkg>
 			<vTarg>36</vTarg>
 			<vnme>3.4</vnme>
-			<vnum>36</vnum>
+			<vnum>38</vnum>
 		</Kid>
 		<Share sr="Share">
 			<b>true</b>
@@ -2780,7 +2841,7 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
 	</Scene>
 	<Scene sr="sceneAAB Debug Scene">
 		<cdate>1750439706851</cdate>
-		<edate>1790466458896</edate>
+		<edate>1794644386899</edate>
 		<heightLand>1216</heightLand>
 		<heightPort>2944</heightPort>
 		<nme>AAB Debug Scene</nme>
@@ -2959,6 +3020,13 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
             &lt;span class="value" id="dimming-status"&gt;&lt;/span&gt;
         &lt;/div&gt;
         &lt;div id="dimming-details" class="dimming-details" style="display: none;"&gt;&lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class="section-header" id="night-light-header" style="display: none;"&gt;Night Light&lt;/div&gt;
+    &lt;div class="card" id="night-light-card" style="display: none;"&gt;
+        &lt;div class="row"&gt;&lt;span class="label"&gt;Status&lt;/span&gt;&lt;span class="value" id="night-light-status"&gt;&lt;/span&gt;&lt;/div&gt;
+        &lt;div class="row"&gt;&lt;span class="label"&gt;Circadian Adjustment&lt;/span&gt;&lt;span class="value" id="night-light-circadian"&gt;&lt;/span&gt;&lt;/div&gt;
+        &lt;div class="row"&gt;&lt;span class="label"&gt;Color Temperature&lt;/span&gt;&lt;span class="value" id="night-light-temp"&gt;&lt;/span&gt;&lt;/div&gt;
     &lt;/div&gt;
 
     &lt;div class="section-header"&gt;Automation&lt;/div&gt;
@@ -3543,6 +3611,12 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
         const AAB_DebugRaw = '%AAB_Debug';
         const AAB_PanicSensitivity = '%AAB_PanicSensitivity';
 
+        // Night Light card inputs
+        const NL_EnabledRaw = injected('%AAB_NightLight');
+        const NL_CircadianRaw = injected('%AAB_NightLightCircadian');
+        const NL_TempRaw = injected('%AAB_NightLightTemp');
+        const NL_TempCircRaw = injected('%AAB_NightLightTempCirc');
+
         // Light Sensor card inputs (all already maintained by the existing tasks)
         const S_LastRawLux = injected('%AAB_LastRawLux');
         const S_Accuracy = injected('%AAB_LastSensorAccuracy');
@@ -3707,6 +3781,46 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
                 setText('brightness-percentage', `(${(Math.round(AAB_CurrentBright / AAB_MaxBright * 100))}%)`);
             } else {
                 setText('brightness-percentage', '(-%)');
+            }
+
+            // --- NIGHT LIGHT CARD ---
+            const showNightLight = Boolean(isPrivilegeSet &amp;&amp; AAB_Service === 'On' &amp;&amp; !AAB_Manual_Override);
+            const nlHeader = document.getElementById('night-light-header');
+            const nlCard = document.getElementById('night-light-card');
+            if (nlHeader) nlHeader.style.display = showNightLight ? 'block' : 'none';
+            if (nlCard) nlCard.style.display = showNightLight ? 'block' : 'none';
+
+            if (showNightLight) {
+                const nlIsTrue = NL_EnabledRaw !== null &amp;&amp; NL_EnabledRaw.toLowerCase() === 'true';
+                const nlIsFalse = NL_EnabledRaw !== null &amp;&amp; NL_EnabledRaw.toLowerCase() === 'false';
+                const circIsTrue = NL_CircadianRaw !== null &amp;&amp; NL_CircadianRaw.toLowerCase() === 'true';
+                const circIsFalse = NL_CircadianRaw !== null &amp;&amp; NL_CircadianRaw.toLowerCase() === 'false';
+
+                if (nlIsTrue) {
+                    setHTML('night-light-status', `&lt;span class="state-active"&gt;true&lt;/span&gt;`);
+                } else if (nlIsFalse) {
+                    setHTML('night-light-status', `&lt;span class="state-inactive"&gt;false&lt;/span&gt;`);
+                } else {
+                    setText('night-light-status', 'N/A');
+                }
+
+                if (circIsTrue) {
+                    setHTML('night-light-circadian', `&lt;span class="state-active"&gt;true&lt;/span&gt;`);
+                } else if (circIsFalse) {
+                    setHTML('night-light-circadian', `&lt;span class="state-inactive"&gt;false&lt;/span&gt;`);
+                } else {
+                    setText('night-light-circadian', 'N/A');
+                }
+
+                if (nlIsTrue &amp;&amp; circIsFalse) {
+                    const temp = NL_TempRaw !== null ? parseInt(NL_TempRaw, 10) : NaN;
+                    setText('night-light-temp', !isNaN(temp) ? `${temp} K` : '(Null)');
+                } else if (nlIsTrue &amp;&amp; circIsTrue) {
+                    const tempCirc = NL_TempCircRaw !== null ? parseInt(NL_TempCircRaw, 10) : NaN;
+                    setText('night-light-temp', !isNaN(tempCirc) ? `${tempCirc} K` : '(Null)');
+                } else {
+                    setText('night-light-temp', '(Null)');
+                }
             }
 
             // --- LIGHT SENSOR CARD ---
@@ -5298,7 +5412,7 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
 	</Scene>
 	<Scene sr="sceneAAB Hand-off Scene">
 		<cdate>1750439706851</cdate>
-		<edate>1792092463097</edate>
+		<edate>1794305415619</edate>
 		<heightLand>1216</heightLand>
 		<heightPort>2944</heightPort>
 		<nme>AAB Hand-off Scene</nme>
@@ -5725,6 +5839,15 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
         font-weight: 700;
     }
 
+    .cal-detail {
+        display: block;
+        margin-top: 6px;
+        color: var(--text-sec);
+        font-family: 'SF Mono', 'Roboto Mono', monospace;
+        font-size: 0.72rem;
+        word-break: break-word;
+    }
+
     /* ========================================================= */
     /* Footer buttons &amp; flash                                    */
     /* ========================================================= */
@@ -5992,7 +6115,9 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
                 &lt;br&gt;&lt;br&gt;
                 &lt;strong&gt;Purpose:&lt;/strong&gt; Allows AAB to detect and read High Brightness Mode (values above 255) when Adaptive Brightness takes over in bright direct sunlight.
                 &lt;br&gt;&lt;br&gt;
-                &lt;em&gt;Note: Running this will step your screen brightness through 13 levels over ~5 seconds. Requires elevated privileges or Tasker DUMP permission.&lt;/em&gt;
+                &lt;strong&gt;Brightness ceiling:&lt;/strong&gt; If brightness stops rising near the top, the calibration accepts it only when &lt;code&gt;dumpsys display&lt;/code&gt; confirms it as the High Brightness Mode transition point. Above that point, AAB reports High Brightness Mode.
+                &lt;br&gt;&lt;br&gt;
+                &lt;em&gt;Note: Running this will step your screen brightness through 13 levels for a few seconds. Requires Root, Shizuku, ADB WiFi or the Tasker DUMP permission. Turn battery saver off first, and calibrate again after a system update.&lt;/em&gt;
             &lt;/div&gt;
 
             &lt;div class="note" id="cal-note"&gt;
@@ -6000,7 +6125,8 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
             &lt;/div&gt;
 
             &lt;div class="validation-error" id="cal-error-banner" style="margin: 12px 0 0 0; display: none;"&gt;
-                &lt;strong&gt;Calibration Failed:&lt;/strong&gt; Unable to sample dumpsys display correctly. Verify Tasker has been granted &lt;code&gt;android.permission.DUMP&lt;/code&gt; via ADB or root.
+                &lt;strong&gt;Calibration Failed:&lt;/strong&gt; &lt;span id="cal-error-text"&gt;&lt;/span&gt;
+                &lt;span class="cal-detail" id="cal-error-detail"&gt;&lt;/span&gt;
             &lt;/div&gt;
 
             &lt;div style="margin-top: 14px;"&gt;
@@ -6055,6 +6181,14 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
     // Calibration Polling State
     let calPollTimer = null;
     let isCalibrating = false;
+
+    // A sweep can take ~80 s on a slow shell (13 levels x 5 s deadline + shell rounding).
+    const CAL_POLL_MS = 500;
+    const CAL_MAX_POLLS = 240; // 240 * 500ms = 120 seconds max
+
+    // Fallbacks; _CalibrateDisplayRange stores the real message in %AAB_CalError.
+    const CAL_MSG_NO_READING = "AAB could not read the display's brightness. Retry the calibration.";
+    const CAL_MSG_INTERRUPTED = 'The calibration was interrupted. Retry.';
 
     /* ========================================================= */
     /* Tasker globals &amp; Task execution                           */
@@ -6147,7 +6281,7 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
             case 'running':
                 badge.classList.add('badge-yellow');
                 badge.textContent = 'Calibrating...';
-                note.textContent = 'Screen brightness steps are actively being tested. Please wait...';
+                note.textContent = 'Screen brightness steps are being tested. Please wait...';
                 btn.textContent = 'Calibrating...';
                 btn.className = 'btn btn-dark btn-disabled';
                 break;
@@ -6155,24 +6289,36 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
             case 'calibrated':
                 badge.classList.add('badge-green');
                 badge.textContent = 'Calibrated';
-                note.textContent = 'Hardware brightness curve is verified. Display supports HBM reading above 255.';
+                note.textContent = 'Hardware brightness curve verified. While Android is in control, a reading above 255 means High Brightness Mode is on.';
                 btn.textContent = 'Recalibrate Display';
                 btn.className = 'btn btn-dark';
                 break;
 
-            case 'error':
+            case 'error': {
+                const errText = document.getElementById('cal-error-text');
+                const errDetail = document.getElementById('cal-error-detail');
+                // An "error" stored without a message predates causes: neutral wording (Tideo DE-032).
+                const message = taskerGlobal('AAB_CalError') || CAL_MSG_NO_READING;
+                const detail = taskerGlobal('AAB_CalDetail');
+
                 badge.classList.add('badge-red');
                 badge.textContent = 'Failed';
-                note.textContent = 'Last calibration failed. Elevated privileges or permissions were not detected.';
+                note.textContent = 'The last calibration failed.';
+                if (errText) errText.textContent = message;
+                if (errDetail) {
+                    errDetail.textContent = detail ? 'Details: ' + detail : '';
+                    errDetail.style.display = detail ? 'block' : 'none';
+                }
                 errBanner.style.display = 'block';
                 btn.textContent = 'Retry Calibration';
                 btn.className = 'btn btn-teal';
                 break;
+            }
 
             case 'needed':
                 badge.classList.add('badge-yellow');
                 badge.textContent = 'Update Needed';
-                note.textContent = 'Device fingerprint changed or calibration was invalidated. Calibration recommended.';
+                note.textContent = 'The system was updated since the last calibration. Calibrate again.';
                 btn.textContent = 'Calibrate Display';
                 btn.className = 'btn btn-teal';
                 break;
@@ -6195,7 +6341,7 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
 
         if (state === 'calibrated') {
             const proceed = confirm(
-                "Display is already calibrated.\n\nRecalibrating will cycle screen brightness levels for several seconds. Do you want to proceed?"
+                "Recalibrate display?\n\nThe display is already calibrated. Recalibrating steps your screen brightness through several levels for a few seconds."
             );
             if (!proceed) return;
         }
@@ -6204,16 +6350,20 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
     }
 
     function startCalibration() {
-        isCalibrating = true;
         setTaskerGlobal('AAB_BrightCal', 'running');
         updateCalibrationUI();
 
-        showFlash('Starting display calibration. Do not touch the screen...', 3500);
+        showFlash("Starting display calibration. Don't touch the screen...", 3500);
 
         performTaskSafe('_CalibrateDisplayRange', 10);
 
+        pollCalibration();
+    }
+
+    // Also resumes after the page is reopened mid-calibration, so a stale "running" never sticks.
+    function pollCalibration() {
+        isCalibrating = true;
         let attempts = 0;
-        const maxAttempts = 50; // 50 * 500ms = 25 seconds max
 
         if (calPollTimer) clearInterval(calPollTimer);
 
@@ -6227,21 +6377,24 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
                 updateCalibrationUI();
 
                 if (currentCal === 'error') {
-                    showFlash('⚠️ Calibration failed. Check Tasker DUMP permission.', 4000);
+                    showFlash('⚠️ ' + (taskerGlobal('AAB_CalError') || CAL_MSG_NO_READING), 5000);
                 } else if (currentCal.indexOf(':') !== -1) {
-                    showFlash('✓ Display successfully calibrated.', 3500);
+                    showFlash('✓ Display calibrated. While Android is in control, brightness can now read above 255 when High Brightness Mode engages.', 4000);
                 }
                 return;
             }
 
-            if (attempts &gt;= maxAttempts) {
+            if (attempts &gt;= CAL_MAX_POLLS) {
                 clearInterval(calPollTimer);
                 isCalibrating = false;
                 setTaskerGlobal('AAB_BrightCal', 'error');
+                setTaskerGlobal('AAB_CalCause', 'INTERRUPTED');
+                setTaskerGlobal('AAB_CalError', CAL_MSG_INTERRUPTED);
+                setTaskerGlobal('AAB_CalDetail', 'no result from _CalibrateDisplayRange within ' + (CAL_MAX_POLLS * CAL_POLL_MS / 1000) + ' s');
                 updateCalibrationUI();
-                showFlash('⚠️ Calibration timed out.', 4000);
+                showFlash('⚠️ Calibration timed out. ' + CAL_MSG_INTERRUPTED, 4000);
             }
-        }, 500);
+        }, CAL_POLL_MS);
     }
 
     /* ========================================================= */
@@ -6483,6 +6636,9 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
 
         // Check Display Calibration Status
         updateCalibrationUI();
+        if (getCalibrationState() === 'running') {
+            pollCalibration();
+        }
 
         // Retrieve settings
         initialAdaptiveOn = taskerBoolean('AAB_AdaptiveOn');
@@ -14687,6 +14843,90 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
 			<Str sr="arg0" ve="3">AAB Hand-off Scene</Str>
 		</Action>
 	</Task>
+	<Task sr="task101">
+		<cdate>1772003393887</cdate>
+		<edate>1791876497958</edate>
+		<id>101</id>
+		<nme>_ShowHand-offScene</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%AAB_HandoffHysteresis</lhs>
+					<op>13</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%AAB_HandoffHysteresis</Str>
+			<Str sr="arg1" ve="3">0.8</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act3" ve="7">
+			<code>47</code>
+			<se>false</se>
+			<Str sr="arg0" ve="3">AAB Hand-off Scene</Str>
+			<Int sr="arg1" val="7"/>
+			<Int sr="arg10" val="1"/>
+			<Int sr="arg2" val="100"/>
+			<Int sr="arg3" val="100"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="1"/>
+			<Int sr="arg6" val="0"/>
+			<Int sr="arg7" val="1"/>
+			<Int sr="arg8" val="1"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act4" ve="7">
+			<code>37</code>
+			<coll>false</coll>
+			<ConditionList sr="if">
+				<bool0>And</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%err</lhs>
+					<op>12</op>
+					<rhs></rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%AAB_Package</lhs>
+					<op>3</op>
+					<rhs>*com.tideo.aab*</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act5" ve="7">
+			<code>49</code>
+			<se>false</se>
+			<Str sr="arg0" ve="3">AAB Hand-off Scene</Str>
+		</Action>
+		<Action sr="act6" ve="7">
+			<code>47</code>
+			<Str sr="arg0" ve="3">AAB Hand-off Scene</Str>
+			<Int sr="arg1" val="7"/>
+			<Int sr="arg10" val="1"/>
+			<Int sr="arg2" val="100"/>
+			<Int sr="arg3" val="100"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="1"/>
+			<Int sr="arg6" val="0"/>
+			<Int sr="arg7" val="1"/>
+			<Int sr="arg8" val="1"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act7" ve="7">
+			<code>38</code>
+		</Action>
+	</Task>
 	<Task sr="task102">
 		<cdate>1791824466798</cdate>
 		<edate>1791869638754</edate>
@@ -14814,9 +15054,885 @@ return String.valueOf(decVal);</Str>
 			<code>38</code>
 		</Action>
 	</Task>
+	<Task sr="task103">
+		<cdate>1791986712579</cdate>
+		<edate>1794305363968</edate>
+		<id>103</id>
+		<nme>_CalibrateDisplayRange</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%temp_service</Str>
+			<Str sr="arg1" ve="3">%AAB_Service</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">_QSToggleAABService V2</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%temp_service</lhs>
+					<op>2</op>
+					<rhs>On</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>474</code>
+			<se>false</se>
+			<Str sr="arg0" ve="3">import android.provider.Settings;
+import android.os.Build;
+import android.os.PowerManager;
+import android.content.Context;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Iterator;
+import java.util.LinkedHashSet;
+import java.util.regex.Pattern;
+import java.util.regex.Matcher;
+
+/*
+ * Display range calibration.
+ *
+ * What this measures: the software brightness value the display power state requests
+ * (e.g. AOSP DisplayPowerState.mScreenBrightness) for each SCREEN_BRIGHTNESS setting.
+ * It is a mapping between brightness representations, not a measurement of panel
+ * luminance.
+ *
+ * Strategy:
+ *  - Refused before any write while battery saver is on: it scales every reading (Tideo DE-028).
+ *  - Every candidate field present at the first read is tracked in parallel.
+ *  - Values are attributed to a display by the most recent mDisplayId line, and the
+ *    default display (0) is preferred. Without attribution, a field is used only if
+ *    all of its occurrences agree.
+ *  - Each point has a hard deadline. A field is recorded at a point only once it has
+ *    met its settle criterion inside the sampling loop; there is no fallback.
+ *  - After the sweep, fields are validated by behaviour (Tideo DE-030): raw rises strictly,
+ *    except for one plateau at the top that starts at setting 128 or above, holds through 255
+ *    and is corroborated by the dump as the HBM transition point. It is stored as
+ *    255:&lt;plateau&gt; with %AAB_BrightCalHBM; any other plateau fails the run.
+ *  - A failure stores "error" plus its cause (%AAB_CalCause), one message per cause
+ *    (%AAB_CalError) and the technical detail (%AAB_CalDetail) (Tideo DE-032).
+ */
+
+/* Select execution backend from Tasker configuration. */
+privilege = tasker.getVariable("AAB_SecondaryPrivilege");
+if (privilege == null) {
+    privilege = "None";
+}
+privilege = privilege.trim();
+
+cr = context.getContentResolver();
+
+pts = new int[]{1, 5, 10, 25, 50, 75, 100, 128, 150, 175, 200, 225, 255};
+TOP = 255;
+
+/* Candidate fields, highest priority first. */
+FIELD_NAMES = new String[]{"mScreenBrightness", "mDisplayBrightness", "mCurrentScreenBrightness"};
+DEFAULT_DISPLAY = 0;
+
+POLL_MS = 150;       /* pause between reads */
+SETTLE_MS = 400;     /* a value that moved off the previous point must hold this long */
+PLATEAU_MS = 2000;   /* a value equal to the previous point (or at point 0) must hold this long */
+POINT_MS = 5000;     /* hard per-point deadline (shell timeout rounding can add &lt; 1 s) */
+PLATEAU_FLOOR = 128; /* a top plateau must start at this setting or above (Tideo DE-030) */
+
+FIELD_PAT = Pattern.compile("\\b(mScreenBrightness|mDisplayBrightness|mCurrentScreenBrightness)\\s*[=:]\\s*([0-9]*\\.?[0-9]+(?:[eE][-+]?[0-9]+)?)");
+/* Matches "mDisplayId=0" and AOSP DisplayBrightnessController's "mDisplayId=: 0". */
+ID_PAT = Pattern.compile("\\bmDisplayId\\s*[=:]\\s*:?\\s*(-?[0-9]+)");
+/* Ceiling lines that corroborate a plateau, as Tideo's DisplayBrightnessDump keeps them. */
+CORR_PAT = Pattern.compile("mCachedBrightnessInfo\\.(?:hbmTransitionPoint|brightnessMax|brightnessMaxReason)\\s*=|(?&lt;![A-Za-z])(?:mHbmData|mAppliedLowPower)=");
+TRANSITION_PAT = Pattern.compile("(?:hbmTransitionPoint\\s*=|(?&lt;![A-Za-z])transition:)\\s*([^\\s,}]+)");
+MAX_PAT = Pattern.compile("brightnessMax\\s*=\\s*([^\\s,}]+)");
+REASON_PAT = Pattern.compile("brightnessMaxReason\\s*=\\s*(\\S+)");
+
+/* grep keeps line order, so the mDisplayId context lines survive the filter. */
+PIPED_CMD = "dumpsys display | grep -E 'Permission Denial|mDisplayId|(mScreenBrightness|mDisplayBrightness|mCurrentScreenBrightness)[[:space:]]*[=:]|mCachedBrightnessInfo\\.(hbmTransitionPoint|brightnessMax)|mHbmData=|mAppliedLowPower='";
+PLAIN_CMD = "dumpsys display";
+
+/* One message per cause, shared by the flash and the webview (Tideo DE-032). */
+CAUSE_MSG = new HashMap();
+CAUSE_MSG.put("NO_ACCESS", "AAB has no way to read the display's brightness. Grant Tasker the DUMP permission over ADB, or choose Root, Shizuku or ADB WiFi as secondary privilege, then retry.");
+CAUSE_MSG.put("NO_READING", "AAB could not read the display's brightness. Retry the calibration.");
+CAUSE_MSG.put("READING_LOST", "Brightness readings stopped partway through the calibration. Retry.");
+CAUSE_MSG.put("ADAPTIVE", "Calibration needs manual brightness. Turn Adaptive Brightness off, then retry.");
+CAUSE_MSG.put("UNSTEADY", "Brightness readings did not settle. Keep the screen on and untouched, then retry.");
+CAUSE_MSG.put("CEILING_UNCONFIRMED", "Brightness stopped rising early, and AAB could not confirm that High Brightness Mode starts there. Retry later, with the phone cool.");
+CAUSE_MSG.put("INTERRUPTED", "The calibration was interrupted. Retry.");
+CAUSE_MSG.put("BATTERY_SAVER", "Calibration not started: battery saver dims every brightness reading, so a calibration taken now would be wrong. Turn battery saver off, then retry.");
+
+/* Shared mutable state lives in arrays and collections so methods mutate it in place. */
+usePipe = new boolean[]{true};
+denied = new boolean[]{false};
+discovered = new boolean[]{false};
+reachable = new boolean[]{false}; /* some read in the current point got an answer from the shell */
+shellDiag = new String[]{null};
+causeAt = new String[]{null};     /* cause of the last failed point */
+ambiguous = new HashSet();   /* fields whose value was ambiguous in the latest read */
+alive = new LinkedHashSet(); /* candidates still under test, in priority order */
+dropReason = new HashMap();  /* field -&gt; why it was rejected */
+dropCause = new HashMap();   /* field -&gt; failure cause for that rejection */
+series = new HashMap();      /* field -&gt; double[] reading per calibration point */
+corr = new ArrayList();      /* ceiling lines of the latest read, as Object[]{displayId, line} */
+corrAt = new Object[pts.length]; /* ceiling lines of the read recorded at each point */
+fieldLevels = new HashMap(); /* field -&gt; int[] levels to store */
+fieldRaws = new HashMap();   /* field -&gt; double[] raws to store */
+fieldHbm = new HashMap();    /* field -&gt; Double HBM boundary, for a corroborated ceiling */
+
+safeStr(Object s) {
+    if (s == null) {
+        return "";
+    }
+    return s.toString();
+}
+
+abbrev(String s) {
+    String t = s.trim().replace('\n', ' ');
+    if (t.length() &gt; 200) {
+        return t.substring(0, 200) + "...";
+    }
+    return t;
+}
+
+/* Plain decimal, never scientific notation (Java prints 4.0E-4 for small values). */
+plain(double d) {
+    return new java.math.BigDecimal(Double.toString(d)).toPlainString();
+}
+
+storeFailure(String cause, String detail) {
+    String d = detail == null ? "" : detail;
+    tasker.log("AAB: Calibration failed (" + cause + "): " + d);
+    tasker.setVariable("AAB_BrightCal", "error");
+    tasker.setVariable("AAB_BrightCalField", "");
+    tasker.setVariable("AAB_BrightCalHBM", "");
+    tasker.setVariable("AAB_CalCause", cause);
+    tasker.setVariable("AAB_CalError", (String) CAUSE_MSG.get(cause));
+    tasker.setVariable("AAB_CalDetail", d);
+}
+
+/* Run a shell command whose timeout never extends far past the given deadline. Null if the backend threw. */
+runCmd(String command, long deadline) {
+    long remaining = deadline - System.currentTimeMillis();
+    int timeoutSec = (int) Math.max(1, Math.ceil(remaining / 1000.0));
+    try {
+        if (privilege.equals("Root")) {
+            return tasker.runShellRoot(command, timeoutSec);
+        } else if (privilege.equals("ADB WiFi")) {
+            return tasker.runShellAdbWifi(command, timeoutSec);
+        } else if (privilege.equals("Shizuku")) {
+            return tasker.runShellShizuku(command, timeoutSec);
+        }
+        return tasker.runShellTasker(command, timeoutSec);
+    } catch (Throwable e) {
+        shellDiag[0] = privilege + " shell unavailable: " + e;
+        return null;
+    }
+}
+
+/* Backends differ in where errors land (Shizuku: stderr, ADB WiFi: stdout), so check both. */
+checkDenied(String out, String err) {
+    String o = out.toLowerCase();
+    String e = err.toLowerCase();
+    if (o.indexOf("permission denial") &gt;= 0 || e.indexOf("permission denial") &gt;= 0 || e.indexOf("securityexception") &gt;= 0) {
+        denied[0] = true;
+        shellDiag[0] = "dumpsys display permission denied via " + privilege + ": " + abbrev(e.length() &gt; 0 ? err : out) + ". Grant android.permission.DUMP or choose Root/Shizuku/ADB WiFi.";
+        return true;
+    }
+    return false;
+}
+
+/* Returns dump text to parse, or null (with shellDiag set) on failure. */
+fetchDump(long deadline) {
+    Object r = null;
+    String out = "";
+    String err = "";
+    if (System.currentTimeMillis() &gt;= deadline) {
+        return null;
+    }
+    if (usePipe[0]) {
+        r = runCmd(PIPED_CMD, deadline);
+        if (r != null) {
+            out = safeStr(r.getOutputString());
+            err = safeStr(r.getErrorString());
+            if (checkDenied(out, err)) {
+                return null;
+            }
+            reachable[0] = true;
+            if (out.trim().length() &gt; 0) {
+                return out;
+            }
+        }
+        /*
+         * Empty filtered output: grep matched nothing (exit 1, not a dumpsys failure),
+         * or the pipe itself failed. Switch to the unfiltered dump, which is decisive.
+         */
+        usePipe[0] = false;
+        tasker.log("AAB: filtered read empty (success=" + (r != null &amp;&amp; r.getSuccess()) + ", stderr=" + abbrev(err) + "); switching to unfiltered dumpsys display");
+        if (System.currentTimeMillis() &gt;= deadline) {
+            return null;
+        }
+    }
+    r = runCmd(PLAIN_CMD, deadline);
+    if (r == null) {
+        if (shellDiag[0] == null) {
+            shellDiag[0] = "shell returned no result via " + privilege;
+        }
+        return null;
+    }
+    out = safeStr(r.getOutputString());
+    err = safeStr(r.getErrorString());
+    if (checkDenied(out, err)) {
+        return null;
+    }
+    reachable[0] = true;
+    if (!r.getSuccess()) {
+        shellDiag[0] = "dumpsys display failed via " + privilege + ": " + abbrev(err.length() &gt; 0 ? err : out);
+        return null;
+    }
+    if (out.trim().length() == 0) {
+        shellDiag[0] = "dumpsys display printed nothing via " + privilege + (err.length() &gt; 0 ? ": " + abbrev(err) : "");
+        return null;
+    }
+    return out;
+}
+
+/*
+ * Parse one dump into field -&gt; value for the default display.
+ * Occurrences are attributed to the most recent mDisplayId seen above them. Values
+ * attributed to display 0 win; if a field has none, it is accepted only when every
+ * occurrence agrees. Anything else is ambiguous and left out of the snapshot.
+ * Ceiling lines go to corr, with the display they belong to.
+ */
+parseSnapshot(String text) {
+    HashMap occ = new HashMap();
+    Integer currentId = null;
+    corr.clear();
+    String[] lines = text.split("\n");
+    for (int n = 0; n &lt; lines.length; n++) {
+        String line = lines[n];
+        Matcher im = ID_PAT.matcher(line);
+        if (im.find()) {
+            try {
+                currentId = Integer.valueOf(im.group(1));
+            } catch (Exception ex) {
+                currentId = null;
+            }
+        }
+        boolean fieldLine = false;
+        Matcher fm = FIELD_PAT.matcher(line);
+        while (fm.find()) {
+            fieldLine = true;
+            double v = -1.0;
+            try {
+                v = Double.parseDouble(fm.group(2));
+            } catch (Exception ex) {
+                v = -1.0;
+            }
+            if (Double.isNaN(v) || Double.isInfinite(v) || v &lt; 0) {
+                continue;
+            }
+            ArrayList list = (ArrayList) occ.get(fm.group(1));
+            if (list == null) {
+                list = new ArrayList();
+                occ.put(fm.group(1), list);
+            }
+            list.add(new Object[]{currentId, Double.valueOf(v)});
+        }
+        if (!fieldLine &amp;&amp; CORR_PAT.matcher(line).find()) {
+            corr.add(new Object[]{currentId, line.trim()});
+        }
+    }
+
+    ambiguous.clear();
+    HashMap snap = new HashMap();
+    Iterator it = occ.keySet().iterator();
+    while (it.hasNext()) {
+        String f = (String) it.next();
+        ArrayList list = (ArrayList) occ.get(f);
+        Double chosen = null;
+        boolean conflict = false;
+        boolean attributed = false;
+        for (int n = 0; n &lt; list.size(); n++) {
+            Object[] o = (Object[]) list.get(n);
+            if (o[0] != null &amp;&amp; ((Integer) o[0]).intValue() == DEFAULT_DISPLAY) {
+                attributed = true;
+                if (chosen == null) {
+                    chosen = (Double) o[1];
+                } else if (!chosen.equals(o[1])) {
+                    conflict = true;
+                }
+            }
+        }
+        if (!attributed) {
+            for (int n = 0; n &lt; list.size(); n++) {
+                Object[] o = (Object[]) list.get(n);
+                if (chosen == null) {
+                    chosen = (Double) o[1];
+                } else if (!chosen.equals(o[1])) {
+                    conflict = true;
+                }
+            }
+        }
+        if (conflict || chosen == null) {
+            ambiguous.add(f);
+        } else {
+            snap.put(f, chosen);
+        }
+    }
+    return snap;
+}
+
+/* Ceiling lines of a recorded read: the default display's when any are attributed to it, else all. */
+corrLines(Object recorded) {
+    ArrayList out = new ArrayList();
+    if (recorded == null) {
+        return out;
+    }
+    ArrayList list = (ArrayList) recorded;
+    boolean any0 = false;
+    for (int n = 0; n &lt; list.size(); n++) {
+        Object[] o = (Object[]) list.get(n);
+        if (o[0] != null &amp;&amp; ((Integer) o[0]).intValue() == DEFAULT_DISPLAY) {
+            any0 = true;
+        }
+    }
+    for (int n = 0; n &lt; list.size(); n++) {
+        Object[] o = (Object[]) list.get(n);
+        if (!any0 || (o[0] != null &amp;&amp; ((Integer) o[0]).intValue() == DEFAULT_DISPLAY)) {
+            out.add(o[1]);
+        }
+    }
+    return out;
+}
+
+sameNumber(String s, double v) {
+    try {
+        return Double.parseDouble(s) == v;
+    } catch (Exception e) {
+        return false;
+    }
+}
+
+/*
+ * Tideo's DisplayBrightnessDump.isHbmBoundary (DE-030): at least one printed transition point
+ * (hbmTransitionPoint, or mHbmData's transition:), every one equal to the plateau, and where
+ * printed, brightnessMax equal to it and brightnessMaxReason 0.
+ */
+isHbmBoundary(ArrayList lines, double plateau) {
+    int transitions = 0;
+    for (int n = 0; n &lt; lines.size(); n++) {
+        String line = (String) lines.get(n);
+        Matcher m = TRANSITION_PAT.matcher(line);
+        while (m.find()) {
+            transitions++;
+            if (!sameNumber(m.group(1), plateau)) {
+                return false;
+            }
+        }
+        m = MAX_PAT.matcher(line);
+        while (m.find()) {
+            if (!sameNumber(m.group(1), plateau)) {
+                return false;
+            }
+        }
+        m = REASON_PAT.matcher(line);
+        while (m.find()) {
+            if (!m.group(1).equals("0")) {
+                return false;
+            }
+        }
+    }
+    return transitions &gt; 0;
+}
+
+/* Has field f met its settle criterion at point idx, as of the read taken at time at? */
+isSettled(String f, HashMap snap, HashMap since, long at, int idx) {
+    if (!snap.containsKey(f) || !since.containsKey(f)) {
+        return false;
+    }
+    long held = at - ((Long) since.get(f)).longValue();
+    if (idx == 0) {
+        return held &gt;= PLATEAU_MS;
+    }
+    double v = ((Double) snap.get(f)).doubleValue();
+    double before = ((double[]) series.get(f))[idx - 1];
+    if (v != before) {
+        return held &gt;= SETTLE_MS;
+    }
+    return held &gt;= PLATEAU_MS;
+}
+
+describeDrops() {
+    StringBuilder b = new StringBuilder();
+    for (int k = 0; k &lt; FIELD_NAMES.length; k++) {
+        if (dropReason.containsKey(FIELD_NAMES[k])) {
+            if (b.length() &gt; 0) {
+                b.append("; ");
+            }
+            b.append(FIELD_NAMES[k]).append(": ").append(dropReason.get(FIELD_NAMES[k]));
+        }
+    }
+    return b.toString();
+}
+
+/* Tideo's cause for a point with no usable reading (DE-032). */
+unreadCause(boolean sampled, boolean wasRead) {
+    if (sampled) {
+        return "UNSTEADY";
+    }
+    if (wasRead || discovered[0]) {
+        return "READING_LOST";
+    }
+    return reachable[0] ? "NO_READING" : "NO_ACCESS";
+}
+
+/* One trace line per point, like Tideo's TideoCalibration log (DE-029). */
+logPoint(int setting, HashMap snap, long began, int reads, String end) {
+    StringBuilder b = new StringBuilder();
+    Iterator it = alive.iterator();
+    while (it.hasNext()) {
+        String f = (String) it.next();
+        if (b.length() &gt; 0) {
+            b.append(", ");
+        }
+        b.append(f).append("=").append(snap != null &amp;&amp; snap.containsKey(f) ? plain(((Double) snap.get(f)).doubleValue()) : "-");
+    }
+    tasker.log("AAB: cal level " + setting + ": " + end + " after " + (System.currentTimeMillis() - began) + " ms, " + reads + " reads; " + b);
+}
+
+/*
+ * Sample one calibration point until every live candidate has settled or the deadline
+ * passes. Candidates that have not settled by the deadline are dropped. Returns false
+ * if no candidate survives (or reads failed outright), with causeAt set.
+ */
+samplePoint(int idx, int setting) {
+    long began = System.currentTimeMillis();
+    long deadline = began + POINT_MS;
+    HashMap last = null;
+    long lastAt = 0;
+    HashMap since = new HashMap();
+    boolean wasRead = discovered[0];
+    boolean sampled = false;
+    int reads = 0;
+    reachable[0] = false;
+
+    while (System.currentTimeMillis() + POLL_MS &lt; deadline) {
+        Thread.sleep(POLL_MS);
+        String text = fetchDump(deadline);
+        reads++;
+        if (denied[0]) {
+            causeAt[0] = wasRead ? "READING_LOST" : "NO_ACCESS";
+            logPoint(setting, null, began, reads, "permission denied");
+            return false;
+        }
+        long now = System.currentTimeMillis();
+        if (text == null) {
+            last = null;
+            since.clear();
+            continue;
+        }
+        HashMap snap = parseSnapshot(text);
+
+        if (!discovered[0]) {
+            for (int k = 0; k &lt; FIELD_NAMES.length; k++) {
+                if (snap.containsKey(FIELD_NAMES[k])) {
+                    alive.add(FIELD_NAMES[k]);
+                    series.put(FIELD_NAMES[k], new double[pts.length]);
+                }
+            }
+            if (alive.isEmpty()) {
+                shellDiag[0] = ambiguous.isEmpty()
+                    ? "no brightness field found in dumpsys display"
+                    : "brightness fields present but ambiguous across displays: " + ambiguous;
+                continue;
+            }
+            discovered[0] = true;
+            for (int k = 0; k &lt; FIELD_NAMES.length; k++) {
+                if (!alive.contains(FIELD_NAMES[k])) {
+                    dropReason.put(FIELD_NAMES[k], ambiguous.contains(FIELD_NAMES[k]) ? "ambiguous across displays" : "not present");
+                }
+            }
+            tasker.log("AAB: calibration candidates " + alive + (ambiguous.isEmpty() ? "" : ", ambiguous " + ambiguous));
+        }
+
+        Iterator it = alive.iterator();
+        while (it.hasNext()) {
+            String f = (String) it.next();
+            if (!snap.containsKey(f)) {
+                since.remove(f);
+                continue;
+            }
+            sampled = true;
+            double v = ((Double) snap.get(f)).doubleValue();
+            if (last != null &amp;&amp; last.containsKey(f) &amp;&amp; ((Double) last.get(f)).doubleValue() == v) {
+                if (!since.containsKey(f)) {
+                    since.put(f, Long.valueOf(lastAt));
+                }
+            } else {
+                since.remove(f);
+            }
+        }
+        last = snap;
+        lastAt = now;
+
+        boolean allSettled = true;
+        it = alive.iterator();
+        while (it.hasNext()) {
+            if (!isSettled((String) it.next(), snap, since, now, idx)) {
+                allSettled = false;
+                break;
+            }
+        }
+        if (allSettled) {
+            it = alive.iterator();
+            while (it.hasNext()) {
+                String f = (String) it.next();
+                ((double[]) series.get(f))[idx] = ((Double) snap.get(f)).doubleValue();
+            }
+            corrAt[idx] = new ArrayList(corr);
+            logPoint(setting, snap, began, reads, "settled");
+            return true;
+        }
+    }
+
+    /* Deadline reached. */
+    if (!discovered[0] || last == null) {
+        causeAt[0] = unreadCause(sampled, wasRead);
+        logPoint(setting, last, began, reads, "no reading");
+        return false;
+    }
+    /* Keep only candidates that had already met their criterion at the last read. */
+    Iterator it = alive.iterator();
+    while (it.hasNext()) {
+        String f = (String) it.next();
+        if (isSettled(f, last, since, lastAt, idx)) {
+            ((double[]) series.get(f))[idx] = ((Double) last.get(f)).doubleValue();
+            continue;
+        }
+        it.remove();
+        if (!last.containsKey(f)) {
+            dropReason.put(f, (ambiguous.contains(f) ? "ambiguous across displays" : "missing") + " at setting " + setting);
+        } else {
+            dropReason.put(f, "did not settle within " + POINT_MS + " ms at setting " + setting);
+        }
+    }
+    corrAt[idx] = new ArrayList(corr);
+    logPoint(setting, last, began, reads, "deadline");
+    if (alive.isEmpty()) {
+        causeAt[0] = unreadCause(sampled, wasRead);
+        return false;
+    }
+    return true;
+}
+
+/*
+ * Behavioural validation of a fully sampled candidate (Tideo DE-030). Returns null if usable,
+ * with the points to store in fieldLevels/fieldRaws and a corroborated ceiling in fieldHbm;
+ * otherwise the reason, with its cause in dropCause.
+ */
+validateField(String f) {
+    double[] s = (double[]) series.get(f);
+    int flat = -1;
+    for (int n = 1; n &lt; s.length; n++) {
+        if (s[n] &lt; s[n - 1]) {
+            dropCause.put(f, "UNSTEADY");
+            return "decreased between settings " + pts[n - 1] + " and " + pts[n] + " (" + s[n - 1] + " -&gt; " + s[n] + ")";
+        }
+        if (s[n] == s[n - 1]) {
+            flat = n;
+            break;
+        }
+    }
+    int keep = s.length;
+    double plateau = -1.0;
+    if (flat &gt;= 0) {
+        plateau = s[flat - 1];
+        if (pts[flat - 1] &lt; PLATEAU_FLOOR) {
+            dropCause.put(f, "UNSTEADY");
+            return "stopped rising at " + plateau + " from setting " + pts[flat - 1] + ", below " + PLATEAU_FLOOR;
+        }
+        for (int n = flat; n &lt; s.length; n++) {
+            if (s[n] != plateau) {
+                dropCause.put(f, "UNSTEADY");
+                return "left the plateau at " + plateau + " at setting " + pts[n] + " (" + s[n] + ")";
+            }
+        }
+        if (!isHbmBoundary(corrLines(corrAt[s.length - 1]), plateau)) {
+            dropCause.put(f, "CEILING_UNCONFIRMED");
+            return "plateau at " + plateau + " from setting " + pts[flat - 1] + " not corroborated by the dump";
+        }
+        /* Points up to the one before the plateau's first, then 255 on the plateau. */
+        keep = flat;
+    }
+    int[] lv = new int[keep];
+    double[] rv = new double[keep];
+    for (int n = 0; n &lt; keep; n++) {
+        lv[n] = pts[n];
+        rv[n] = s[n];
+    }
+    if (flat &gt;= 0) {
+        lv[keep - 1] = TOP;
+        rv[keep - 1] = plateau;
+        fieldHbm.put(f, Double.valueOf(plateau));
+    }
+    fieldLevels.put(f, lv);
+    fieldRaws.put(f, rv);
+    return null;
+}
+
+/* Battery saver scales every reading: refuse before anything is written (Tideo DE-028). */
+pm = (PowerManager) context.getSystemService(Context.POWER_SERVICE);
+if (pm != null &amp;&amp; pm.isPowerSaveMode()) {
+    storeFailure("BATTERY_SAVER", "battery saver is on");
+    return "error";
+}
+
+origMode = Settings.System.getInt(cr, Settings.System.SCREEN_BRIGHTNESS_MODE, 0);
+origBright = Settings.System.getInt(cr, Settings.System.SCREEN_BRIGHTNESS, 128);
+ok = true;
+restoreOk = true;
+failMsg = null;
+cause = null;
+chosenField = null;
+startedAt = System.currentTimeMillis();
+
+try {
+    if (!Settings.System.putInt(cr, Settings.System.SCREEN_BRIGHTNESS_MODE, 0)) {
+        failMsg = "could not switch to manual brightness";
+        cause = "ADAPTIVE";
+        ok = false;
+    }
+    for (p = 0; ok &amp;&amp; p &lt; pts.length; p++) {
+        if (!Settings.System.putInt(cr, Settings.System.SCREEN_BRIGHTNESS, pts[p])) {
+            failMsg = "could not write brightness " + pts[p];
+            cause = "INTERRUPTED";
+            ok = false;
+            break;
+        }
+        if (!samplePoint(p, pts[p])) {
+            ok = false;
+            cause = causeAt[0] != null ? causeAt[0] : "NO_READING";
+            if (denied[0] || !discovered[0]) {
+                failMsg = shellDiag[0] != null ? shellDiag[0] : "no brightness field found in dumpsys display";
+            } else if (shellDiag[0] != null &amp;&amp; dropReason.isEmpty()) {
+                failMsg = "reads failed at setting " + pts[p] + ": " + shellDiag[0];
+            } else {
+                failMsg = "no candidate settled at setting " + pts[p] + " (" + describeDrops() + ")";
+            }
+            break;
+        }
+    }
+    if (ok) {
+        for (k = 0; k &lt; FIELD_NAMES.length; k++) {
+            f = FIELD_NAMES[k];
+            if (!alive.contains(f)) {
+                continue;
+            }
+            why = validateField(f);
+            if (why != null) {
+                dropReason.put(f, why);
+                if (cause == null) {
+                    /* The highest-priority candidate's cause names the failure. */
+                    cause = (String) dropCause.get(f);
+                }
+            } else if (chosenField == null) {
+                chosenField = f;
+            }
+        }
+        if (chosenField == null) {
+            ok = false;
+            if (cause == null) {
+                cause = "UNSTEADY";
+            }
+            failMsg = "no field tracked the brightness setting (" + describeDrops() + ")";
+        }
+    }
+} catch (Exception e) {
+    tasker.log("AAB: Calibration error: " + e);
+    failMsg = "exception: " + e;
+    cause = "INTERRUPTED";
+    ok = false;
+} finally {
+    try {
+        if (!Settings.System.putInt(cr, Settings.System.SCREEN_BRIGHTNESS, origBright)) {
+            tasker.log("AAB: Failed to restore original brightness.");
+            restoreOk = false;
+        }
+    } catch (Exception e) {
+        tasker.log("AAB: Brightness restoration exception: " + e);
+        restoreOk = false;
+    }
+    try {
+        if (!Settings.System.putInt(cr, Settings.System.SCREEN_BRIGHTNESS_MODE, origMode)) {
+            tasker.log("AAB: Failed to restore brightness mode.");
+            restoreOk = false;
+        }
+    } catch (Exception e) {
+        tasker.log("AAB: Brightness mode restoration exception: " + e);
+        restoreOk = false;
+    }
+}
+
+/* The ceiling lines the run saw, once (Tideo DE-029). */
+seen = corrLines(corrAt[pts.length - 1] != null ? corrAt[pts.length - 1] : (corr.isEmpty() ? null : corr));
+if (!seen.isEmpty()) {
+    dumpLine = new StringBuilder();
+    for (k = 0; k &lt; seen.size(); k++) {
+        if (k &gt; 0) {
+            dumpLine.append(" | ");
+        }
+        dumpLine.append(seen.get(k));
+    }
+    tasker.log("AAB: cal dump: " + dumpLine);
+}
+
+/* A failed run, or a failed restore, stores "error" with its cause (Tideo DE-032). */
+if (!ok || !restoreOk) {
+    if (!restoreOk) {
+        /* Tideo: a refused restore discards the record and reads as interrupted. */
+        cause = "INTERRUPTED";
+        failMsg = (failMsg == null ? "" : failMsg + "; ") + "could not restore original brightness settings";
+    }
+    storeFailure(cause != null ? cause : "INTERRUPTED", failMsg + " (" + (System.currentTimeMillis() - startedAt) + " ms)");
+    return "error";
+}
+
+levels = (int[]) fieldLevels.get(chosenField);
+raws = (double[]) fieldRaws.get(chosenField);
+hbm = (Double) fieldHbm.get(chosenField);
+sb = new StringBuilder();
+for (p = 0; p &lt; levels.length; p++) {
+    if (p &gt; 0) {
+        sb.append(",");
+    }
+    sb.append(levels[p]).append(":").append(plain(raws[p]));
+}
+cal = sb.toString();
+
+String others = describeDrops();
+tasker.log("AAB: Calibrated on " + chosenField + ", " + levels.length + " points" + (hbm != null ? ", hbm boundary " + plain(hbm.doubleValue()) : "") + ", " + (System.currentTimeMillis() - startedAt) + " ms" + (others.length() &gt; 0 ? " (rejected: " + others + ")" : ""));
+
+/* Commit newly validated calibration data. */
+tasker.setVariable("AAB_BrightCal", cal);
+tasker.setVariable("AAB_BrightCalFP", Build.FINGERPRINT);
+tasker.setVariable("AAB_BrightCalField", chosenField);
+tasker.setVariable("AAB_BrightCalHBM", hbm != null ? plain(hbm.doubleValue()) : "");
+tasker.setVariable("AAB_CalCause", "");
+tasker.setVariable("AAB_CalError", "");
+tasker.setVariable("AAB_CalDetail", "");
+tasker.setVariable("AAB_NeedsCal", "false");
+return "ok";</Str>
+			<Str sr="arg1" ve="3">%cal_result</Str>
+			<Int sr="arg2" val="1"/>
+		</Action>
+		<Action sr="act3" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%cal_result</lhs>
+					<op>3</op>
+					<rhs>ok</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act4" ve="7">
+			<code>548</code>
+			<Str sr="arg0" ve="3">⚠️ ERROR: %AAB_CalError</Str>
+			<Int sr="arg1" val="1"/>
+			<Str sr="arg10" ve="3"/>
+			<Int sr="arg11" val="1"/>
+			<Int sr="arg12" val="0"/>
+			<Str sr="arg13" ve="3"/>
+			<Int sr="arg14" val="0"/>
+			<Str sr="arg15" ve="3">aab_toast</Str>
+			<Int sr="arg2" val="1"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3">#FF007C63</Str>
+			<Str sr="arg7" ve="3"/>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act5" ve="7">
+			<code>43</code>
+		</Action>
+		<Action sr="act6" ve="7">
+			<code>548</code>
+			<Str sr="arg0" ve="3">Successfully calibrated. Brightness readings can now show values above 255 if High Brightness Mode engages via Adaptive Brightness.</Str>
+			<Int sr="arg1" val="1"/>
+			<Str sr="arg10" ve="3"/>
+			<Int sr="arg11" val="1"/>
+			<Int sr="arg12" val="0"/>
+			<Str sr="arg13" ve="3"/>
+			<Int sr="arg14" val="0"/>
+			<Str sr="arg15" ve="3">aab_toast</Str>
+			<Int sr="arg2" val="1"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3">#FF007C63</Str>
+			<Str sr="arg7" ve="3"/>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act7" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act8" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">_QSToggleAABService V2</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%temp_service</lhs>
+					<op>2</op>
+					<rhs>On</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act9" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%AAB_Service</Str>
+			<Str sr="arg1" ve="3">%temp_service</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+	</Task>
 	<Task sr="task104">
 		<cdate>1791987659324</cdate>
-		<edate>1792078271889</edate>
+		<edate>1794305379148</edate>
 		<id>104</id>
 		<nme>_ReadBrightness</nme>
 		<pri>100</pri>
@@ -14832,226 +15948,344 @@ return String.valueOf(decVal);</Str>
 		</Action>
 		<Action sr="act1" ve="7">
 			<code>474</code>
-			<Str sr="arg0" ve="3">
-import android.os.Build;
+			<Str sr="arg0" ve="3">import android.os.Build;
 import android.content.pm.PackageManager;
-import java.util.regex.*;
-import com.joaomgcd.taskerm.shell.CommandResult;
+import java.util.regex.Pattern;
+import java.util.regex.Matcher;
+
+/*
+ * Routine display brightness readout.
+ *
+ * Reads the field chosen at calibration (%AAB_BrightCalField) for the default display,
+ * using the same display attribution rules as the calibration, and converts it to the
+ * 0-255 setting scale through %AAB_BrightCal. Values above the calibrated range (e.g.
+ * Android using HBM) are extrapolated past 255.
+ *
+ * With a corroborated ceiling (%AAB_BrightCalHBM, Tideo DE-031), High Brightness Mode
+ * follows raw &gt; boundary. Just past the boundary the slope still rounds to 255, so the
+ * readout reports 256 there, and the "&gt; 255" check after this action sees the crossing.
+ *
+ * Calibrations made before %AAB_BrightCalField existed are read in legacy mode: the
+ * first brightness field in the dump, which is what those calibrations measured.
+ */
+
+FIELD_NAMES = new String[]{"mScreenBrightness", "mDisplayBrightness", "mCurrentScreenBrightness"};
+DEFAULT_DISPLAY = 0;
+FIELD_PAT = Pattern.compile("\\b(mScreenBrightness|mDisplayBrightness|mCurrentScreenBrightness)\\s*[=:]\\s*([0-9]*\\.?[0-9]+(?:[eE][-+]?[0-9]+)?)");
+ID_PAT = Pattern.compile("\\bmDisplayId\\s*[=:]\\s*:?\\s*(-?[0-9]+)");
+PIPED_CMD = "dumpsys display | grep -E 'Permission Denial|mDisplayId|(mScreenBrightness|mDisplayBrightness|mCurrentScreenBrightness)[[:space:]]*[=:]'";
+PLAIN_CMD = "dumpsys display";
+TIMEOUT_SEC = 5;
+
+str(Object s) {
+    if (s == null) {
+        return "";
+    }
+    return s.toString();
+}
+
+abbrev(String s) {
+    String t = s.trim().replace('\n', ' ');
+    if (t.length() &gt; 200) {
+        return t.substring(0, 200) + "...";
+    }
+    return t;
+}
+
+isDenied(String out, String err) {
+    String o = out.toLowerCase();
+    String e = err.toLowerCase();
+    return o.indexOf("permission denial") &gt;= 0 || e.indexOf("permission denial") &gt;= 0 || e.indexOf("securityexception") &gt;= 0;
+}
+
+runCmd(String command) {
+    if (privilege.equals("Root")) {
+        return tasker.runShellRoot(command, TIMEOUT_SEC);
+    } else if (privilege.equals("ADB WiFi")) {
+        return tasker.runShellAdbWifi(command, TIMEOUT_SEC);
+    } else if (privilege.equals("Shizuku")) {
+        return tasker.runShellShizuku(command, TIMEOUT_SEC);
+    }
+    return tasker.runShellTasker(command, TIMEOUT_SEC);
+}
+
+/* An unset Tasker variable can surface as its own literal name. */
+taskerVar(String name) {
+    String v = tasker.getVariable(name);
+    if (v == null) {
+        return "";
+    }
+    v = v.trim();
+    if (v.equals("%" + name)) {
+        return "";
+    }
+    return v;
+}
 
 /* --- Validate Calibration --- */
 
 cal = tasker.getVariable("AAB_BrightCal");
-
-if (cal == null || cal.length() == 0 ||
-    cal.equals("error")) {
+/* "running" is the webview's marker while a calibration is in progress (or was cut off). */
+if (cal == null || cal.length() == 0 || cal.equals("error") || cal.equals("running")) {
     return;
 }
 
-if (!Build.FINGERPRINT.equals(
-        tasker.getVariable("AAB_BrightCalFP"))) {
-
+if (!Build.FINGERPRINT.equals(tasker.getVariable("AAB_BrightCalFP"))) {
     tasker.setVariable("AAB_NeedsCal", "true");
     return;
 }
 
-/* --- Select Execution Backend --- */
-
-privilege = tasker.getVariable("AAB_SecondaryPrivilege");
-
-if (privilege == null) {
-    privilege = "None";
-}
-
-privilege = privilege.trim();
-
-command = "dumpsys display";
-timeout = 5;
-output = null;
-
+/* Parsed before any shell work, so a bad calibration costs nothing. */
+/* Declared outside the try: some BeanShell builds scope loose variables to the block. */
+n = 0;
+vs = null;
+rs = null;
 try {
-
-    if (privilege.equals("Root")) {
-
-        result = tasker.runShellRoot(command, timeout);
-
-    } else if (privilege.equals("ADB WiFi")) {
-
-        result = tasker.runShellAdbWifi(command, timeout);
-
-    } else if (privilege.equals("Shizuku")) {
-
-        result = tasker.runShellShizuku(command, timeout);
-
-    } else {
-
-        /* Fallback: Tasker with DUMP permission */
-
-        if (context.checkSelfPermission(
-                "android.permission.DUMP")
-                != PackageManager.PERMISSION_GRANTED) {
-
-            tasker.log(
-                "AAB: DUMP permission unavailable."
-            );
-            return;
-        }
-
-        result = tasker.runShellTasker(command, timeout);
-    }
-
-    if (result == null || !result.getSuccess()) {
-
-        tasker.log(
-            "AAB: Display read failed via " + privilege
-        );
+    parts = cal.split(",");
+    n = parts.length;
+    if (n &lt; 2) {
+        tasker.log("AAB: Insufficient calibration points.");
         return;
     }
-
-    output = result.getOutputString();
-
-} catch (Throwable e) {
-
-    tasker.log(
-        "AAB: Display shell error (" +
-        privilege + "): " + e
-    );
+    vs = new double[n];
+    rs = new double[n];
+    for (i = 0; i &lt; n; i++) {
+        kv = parts[i].trim().split(":");
+        if (kv.length != 2) {
+            throw new Exception("Invalid calibration point " + i);
+        }
+        vs[i] = Double.parseDouble(kv[0].trim());
+        rs[i] = Double.parseDouble(kv[1].trim());
+        if (Double.isNaN(vs[i]) || Double.isInfinite(vs[i]) || Double.isNaN(rs[i]) || Double.isInfinite(rs[i])) {
+            throw new Exception("Non-finite calibration point " + i);
+        }
+        if (i &gt; 0 &amp;&amp; vs[i] &lt;= vs[i - 1]) {
+            throw new Exception("Calibration settings not increasing");
+        }
+        /* Raw values may plateau (clamps) but never decrease. */
+        if (i &gt; 0 &amp;&amp; rs[i] &lt; rs[i - 1]) {
+            throw new Exception("Calibration raw values decreasing");
+        }
+    }
+    if (rs[n - 1] &lt;= rs[0]) {
+        throw new Exception("Calibration raw values do not rise");
+    }
+} catch (Exception e) {
+    tasker.log("AAB: Invalid brightness calibration: " + e);
     return;
 }
 
-if (output == null || output.length() == 0) {
-    tasker.log("AAB: Empty display output.");
+/*
+ * A corroborated ceiling is stored as the top point's raw (Tideo DE-030). Anything else
+ * (unparseable, or not the top point) is ignored and the readout keeps "&gt; 255".
+ */
+hbm = null;
+hbmText = taskerVar("AAB_BrightCalHBM");
+if (hbmText.length() &gt; 0) {
+    try {
+        hb = Double.parseDouble(hbmText);
+        if (!Double.isNaN(hb) &amp;&amp; !Double.isInfinite(hb) &amp;&amp; hb == rs[n - 1]) {
+            hbm = Double.valueOf(hb);
+        } else {
+            tasker.log("AAB: HBM boundary " + hbmText + " is not the calibration's top point; ignored.");
+        }
+    } catch (Exception e) {
+        tasker.log("AAB: Invalid HBM boundary '" + hbmText + "'; ignored.");
+    }
+}
+
+/*
+ * Legacy first-match mode applies only when no field was recorded (variable absent or
+ * empty). Any other value must name a known field; an unknown one invalidates the read
+ * rather than applying this calibration to whatever field happens to come first.
+ */
+calField = taskerVar("AAB_BrightCalField");
+legacy = (calField.length() == 0);
+if (!legacy) {
+    known = false;
+    for (k = 0; k &lt; FIELD_NAMES.length; k++) {
+        if (FIELD_NAMES[k].equals(calField)) {
+            known = true;
+        }
+    }
+    if (!known) {
+        tasker.log("AAB: Unknown calibration field '" + calField + "'; read skipped. Recalibrate.");
+        return;
+    }
+}
+
+/* --- Select Execution Backend and Read --- */
+
+privilege = tasker.getVariable("AAB_SecondaryPrivilege");
+if (privilege == null) {
+    privilege = "None";
+}
+privilege = privilege.trim();
+
+if (!privilege.equals("Root") &amp;&amp; !privilege.equals("ADB WiFi") &amp;&amp; !privilege.equals("Shizuku")) {
+    /* Fallback: Tasker with DUMP permission */
+    if (context.checkSelfPermission("android.permission.DUMP") != PackageManager.PERMISSION_GRANTED) {
+        tasker.log("AAB: DUMP permission unavailable.");
+        return;
+    }
+}
+
+text = null;
+try {
+    r = runCmd(PIPED_CMD);
+    out = str(r == null ? null : r.getOutputString());
+    err = str(r == null ? null : r.getErrorString());
+    if (isDenied(out, err)) {
+        tasker.log("AAB: dumpsys display permission denied via " + privilege + ": " + abbrev(err.length() &gt; 0 ? err : out));
+        return;
+    }
+    if (out.trim().length() &gt; 0) {
+        text = out;
+    } else if (r == null || err.trim().length() &gt; 0) {
+        /* The pipe itself failed (not just "no match"): retry unfiltered once. */
+        r = runCmd(PLAIN_CMD);
+        out = str(r == null ? null : r.getOutputString());
+        err = str(r == null ? null : r.getErrorString());
+        if (isDenied(out, err)) {
+            tasker.log("AAB: dumpsys display permission denied via " + privilege + ": " + abbrev(err.length() &gt; 0 ? err : out));
+            return;
+        }
+        if (r == null || !r.getSuccess() || out.trim().length() == 0) {
+            tasker.log("AAB: Display read failed via " + privilege + ": " + abbrev(err.length() &gt; 0 ? err : out));
+            return;
+        }
+        text = out;
+    } else {
+        /* grep exit 1 with a clean stderr: dumpsys ran but shows no brightness field. */
+        tasker.log("AAB: No brightness field in dumpsys display (" + privilege + ").");
+        return;
+    }
+} catch (Throwable e) {
+    tasker.log("AAB: Display shell error (" + privilege + "): " + e);
     return;
 }
 
 /* --- Extract Raw Display Brightness --- */
 
 raw = -1.0;
-
 try {
-
-    pat = Pattern.compile(
-        "(?:mScreenBrightness|" +
-        "mDisplayBrightness|" +
-        "mCurrentScreenBrightness)=" +
-        "([0-9]+(?:\\.[0-9]+)?)"
-    );
-
-    matcher = pat.matcher(output);
-
-    if (matcher.find()) {
-        raw = Double.parseDouble(matcher.group(1));
+    lines = text.split("\n");
+    if (legacy) {
+        /* What pre-field calibrations measured: the first brightness field in the dump. */
+        for (i = 0; i &lt; lines.length &amp;&amp; raw &lt; 0; i++) {
+            fm = FIELD_PAT.matcher(lines[i]);
+            if (fm.find()) {
+                raw = Double.parseDouble(fm.group(2));
+            }
+        }
+    } else {
+        /* Same attribution as calibration: display 0 wins, else all occurrences must agree. */
+        currentId = null;
+        attr0 = null;
+        attrConflict = false;
+        anyVal = null;
+        anyConflict = false;
+        for (i = 0; i &lt; lines.length; i++) {
+            im = ID_PAT.matcher(lines[i]);
+            if (im.find()) {
+                currentId = Integer.valueOf(im.group(1));
+            }
+            fm = FIELD_PAT.matcher(lines[i]);
+            while (fm.find()) {
+                if (!fm.group(1).equals(calField)) {
+                    continue;
+                }
+                fv = Double.parseDouble(fm.group(2));
+                if (Double.isNaN(fv) || Double.isInfinite(fv) || fv &lt; 0) {
+                    continue;
+                }
+                if (currentId != null &amp;&amp; currentId.intValue() == DEFAULT_DISPLAY) {
+                    if (attr0 == null) {
+                        attr0 = Double.valueOf(fv);
+                    } else if (attr0.doubleValue() != fv) {
+                        attrConflict = true;
+                    }
+                }
+                if (anyVal == null) {
+                    anyVal = Double.valueOf(fv);
+                } else if (anyVal.doubleValue() != fv) {
+                    anyConflict = true;
+                }
+            }
+        }
+        if (attr0 != null) {
+            if (attrConflict) {
+                tasker.log("AAB: " + calField + " is ambiguous on display " + DEFAULT_DISPLAY + ".");
+                return;
+            }
+            raw = attr0.doubleValue();
+        } else if (anyVal != null) {
+            if (anyConflict) {
+                tasker.log("AAB: " + calField + " is ambiguous across displays.");
+                return;
+            }
+            raw = anyVal.doubleValue();
+        } else {
+            tasker.log("AAB: Calibrated field " + calField + " not found in dumpsys display.");
+            return;
+        }
     }
-
 } catch (Exception e) {
-
-    tasker.log(
-        "AAB: Brightness parsing failed: " + e
-    );
+    tasker.log("AAB: Brightness parsing failed: " + e);
     return;
 }
 
-if (raw &lt; 0 ||
-    Double.isNaN(raw) ||
-    Double.isInfinite(raw)) {
-
-    tasker.log(
-        "AAB: No valid brightness in display output."
-    );
-    return;
-}
-
-/* --- Parse Calibration Points --- */
-
-try {
-
-    parts = cal.split(",");
-    n = parts.length;
-
-    if (n &lt; 2) {
-        tasker.log(
-            "AAB: Insufficient calibration points."
-        );
-        return;
-    }
-
-    vs = new double[n];
-    rs = new double[n];
-
-    for (i = 0; i &lt; n; i++) {
-
-        kv = parts[i].trim().split(":");
-
-        if (kv.length != 2) {
-            throw new Exception(
-                "Invalid calibration point " + i
-            );
-        }
-
-        vs[i] = Double.parseDouble(kv[0].trim());
-        rs[i] = Double.parseDouble(kv[1].trim());
-
-        if (Double.isNaN(vs[i]) ||
-            Double.isInfinite(vs[i]) ||
-            Double.isNaN(rs[i]) ||
-            Double.isInfinite(rs[i])) {
-
-            throw new Exception(
-                "Non-finite calibration point " + i
-            );
-        }
-
-        /* Raw values must be strictly increasing */
-
-        if (i &gt; 0 &amp;&amp; rs[i] &lt;= rs[i - 1]) {
-            throw new Exception(
-                "Calibration raw values not increasing"
-            );
-        }
-    }
-
-} catch (Exception e) {
-
-    tasker.log(
-        "AAB: Invalid brightness calibration: " + e
-    );
+if (raw &lt; 0 || Double.isNaN(raw) || Double.isInfinite(raw)) {
+    tasker.log("AAB: No valid brightness in display output.");
     return;
 }
 
 /* --- Convert Raw to Calibrated Brightness --- */
 
+v = Double.NaN;
+
+/* Start of the top plateau (p == n - 1 when there is none). */
+p = n - 1;
+while (p &gt; 0 &amp;&amp; rs[p - 1] == rs[n - 1]) {
+    p--;
+}
+
 if (raw &lt;= rs[0]) {
-
-    /* Below calibration range: clamp to minimum */
-
+    /* Below calibration range (or on the bottom plateau): clamp to minimum. */
     v = vs[0];
-
-} else if (raw &gt; rs[n - 1]) {
-
-    /* Above calibration range: extrapolate */
-
-    span = rs[n - 1] - rs[n - 2];
-
-    slope = (vs[n - 1] - vs[n - 2]) / span;
-
-    v = vs[n - 1] +
-        (raw - rs[n - 1]) * slope;
-
-} else {
-
-    /* Within calibration range: interpolate */
-
+} else if (raw == rs[n - 1]) {
+    /* On the top plateau: the normal maximum. */
     v = vs[n - 1];
-
+} else if (raw &gt; rs[n - 1]) {
+    /*
+     * Above calibration range: extrapolate from the top point. Without a plateau this
+     * is the last segment's slope, as before (and as Tideo, DE-027 D2 (a)). With one, the
+     * segment leading into the plateau is usually partly clamped, so use the one before it.
+     */
+    b = (p &lt; n - 1 &amp;&amp; p &gt;= 2) ? p - 1 : p;
+    a = b - 1;
+    while (a &gt;= 0 &amp;&amp; rs[a] == rs[b]) {
+        a--;
+    }
+    if (a &lt; 0) {
+        b = p;
+        a = b - 1;
+        while (a &gt;= 0 &amp;&amp; rs[a] == rs[b]) {
+            a--;
+        }
+    }
+    slope = (vs[b] - vs[a]) / (rs[b] - rs[a]);
+    v = vs[n - 1] + (raw - rs[n - 1]) * slope;
+} else {
+    /*
+     * Within calibration range: interpolate on rising segments only. A raw value equal
+     * to an interior plateau maps to the lowest setting that produced it.
+     */
+    v = vs[n - 1];
     for (i = 1; i &lt; n; i++) {
-
-        if (raw &lt;= rs[i]) {
-
-            fraction = (raw - rs[i - 1]) /
-                       (rs[i] - rs[i - 1]);
-
-            v = vs[i - 1] +
-                fraction * (vs[i] - vs[i - 1]);
-
+        if (rs[i] &gt; rs[i - 1] &amp;&amp; raw &lt;= rs[i]) {
+            fraction = (raw - rs[i - 1]) / (rs[i] - rs[i - 1]);
+            v = vs[i - 1] + fraction * (vs[i] - vs[i - 1]);
             break;
         }
     }
@@ -15060,22 +16294,19 @@ if (raw &lt;= rs[0]) {
 /* --- Validate and Store Results --- */
 
 if (Double.isNaN(v) || Double.isInfinite(v)) {
-
-    tasker.log(
-        "AAB: Invalid calibrated brightness result."
-    );
+    tasker.log("AAB: Invalid calibrated brightness result.");
     return;
 }
 
-tasker.setVariable(
-    "AAB_DisplayRaw",
-    String.valueOf(raw)
-);
+level = Math.round(v);
+/* Tideo DE-031: past a stored boundary HBM is on, even where the slope still rounds to 255. */
+if (hbm != null &amp;&amp; raw &gt; hbm.doubleValue() &amp;&amp; level &lt;= 255) {
+    level = 256;
+}
 
-tasker.setVariable(
-    "AAB_CurrentBright",
-    String.valueOf(Math.round(v))
-);</Str>
+/* Plain decimal, never scientific notation (Java prints 4.0E-4 for small values). */
+tasker.setVariable("AAB_DisplayRaw", new java.math.BigDecimal(Double.toString(raw)).toPlainString());
+tasker.setVariable("AAB_CurrentBright", String.valueOf(level));</Str>
 			<Str sr="arg1" ve="3"/>
 			<Int sr="arg2" val="1"/>
 		</Action>
@@ -18105,7 +19336,7 @@ try {
 		<cdate>1751570897342</cdate>
 		<edate>1751570897342</edate>
 		<id>412</id>
-		<pri>114</pri>
+		<pri>17</pri>
 		<Action sr="act0" ve="7">
 			<code>37</code>
 			<ConditionList sr="if">
@@ -22345,7 +23576,7 @@ tasker.setVariable("AAB_Throttle", String.valueOf(aabThrottle));</Str>
 	</Task>
 	<Task sr="task544">
 		<cdate>1749731158782</cdate>
-		<edate>1792050551741</edate>
+		<edate>1792173062851</edate>
 		<id>544</id>
 		<nme>Evaluate Light Change (Java) V2</nme>
 		<pri>100</pri>
@@ -22407,7 +23638,7 @@ tasker.setVariable("AAB_Throttle", String.valueOf(aabThrottle));</Str>
 			<Str sr="arg0" ve="3">%SmoothedLux</Str>
 			<Str sr="arg1" ve="3">%par1</Str>
 			<Int sr="arg2" val="0"/>
-			<Int sr="arg3" val="1"/>
+			<Int sr="arg3" val="0"/>
 			<Int sr="arg4" val="0"/>
 			<Int sr="arg5" val="0"/>
 			<Int sr="arg6" val="0"/>
@@ -24730,7 +25961,7 @@ tasker.setVariable("sim_calc_dusk", String.valueOf(sim_calc_dusk));</Str>
 	</Task>
 	<Task sr="task554">
 		<cdate>1750188857913</cdate>
-		<edate>1787771559517</edate>
+		<edate>1792430781449</edate>
 		<id>554</id>
 		<nme>Process Sensor Event (Java)</nme>
 		<pri>8</pri>
@@ -31920,7 +33151,7 @@ writeProfile("Night Reading", profNight);</Str>
 		<cdate>1765822173043</cdate>
 		<edate>1765822173043</edate>
 		<id>602</id>
-		<pri>15</pri>
+		<pri>105</pri>
 		<Action sr="act0" ve="7">
 			<code>49</code>
 			<Str sr="arg0" ve="3">AAB Brightness Settings</Str>
@@ -47771,7 +49002,7 @@ E.g. 10^%AAB_ThreshMidpoint equals %aab_10xthreshmidpoint lx</Str>
 	</Task>
 	<Task sr="task72">
 		<cdate>1785559537834</cdate>
-		<edate>1790830506486</edate>
+		<edate>1794644373601</edate>
 		<id>72</id>
 		<nme>_AllPrivilegedToggles</nme>
 		<rty>2</rty>
@@ -48123,7 +49354,7 @@ Output resulting from the command. May be empty.&lt;/_array_net.dinglisch.androi
 		<cdate>1750825517290</cdate>
 		<edate>1772204932888</edate>
 		<id>724</id>
-		<pri>112</pri>
+		<pri>15</pri>
 		<Action sr="act0" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">_UpdateBrightnessFormulae</Str>
@@ -51576,7 +52807,7 @@ h != "" &amp;&amp; /^[0-9:]+ [-+] / &amp;&amp; index($0, " " h " ") &amp;&amp; r
 	</Task>
 	<Task sr="task90">
 		<cdate>1745400000000</cdate>
-		<edate>1791377990003</edate>
+		<edate>1794644180835</edate>
 		<id>90</id>
 		<nme>Dynamic Scale V13 (Java) App Version</nme>
 		<pri>6</pri>
@@ -52840,9 +54071,19 @@ tasker.setVariable("AAB_ScaleDynamic", scale_bd.toString());</Str>
 			</ConditionList>
 		</Action>
 		<Action sr="act87" ve="7">
-			<code>38</code>
+			<code>547</code>
+			<Str sr="arg0" ve="3">%AAB_NightLightTempCirc</Str>
+			<Str sr="arg1" ve="3">%temp</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="1"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="1"/>
 		</Action>
 		<Action sr="act88" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act89" ve="7">
 			<code>37</code>
 			<ConditionList sr="if">
 				<Condition sr="c0" ve="3">
@@ -52852,7 +54093,24 @@ tasker.setVariable("AAB_ScaleDynamic", scale_bd.toString());</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act89" ve="7">
+		<Action sr="act9" ve="7">
+			<code>37</code>
+			<coll>false</coll>
+			<ConditionList sr="if">
+				<bool0>Or</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%AAB_Latitude</lhs>
+					<op>13</op>
+					<rhs></rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%AAB_Longitude</lhs>
+					<op>13</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act90" ve="7">
 			<code>130</code>
 			<Str sr="arg0" ve="3">Evaluate Light Change (Java) V2</Str>
 			<Int sr="arg1">
@@ -52875,27 +54133,10 @@ tasker.setVariable("AAB_ScaleDynamic", scale_bd.toString());</Str>
 				</Condition>
 			</ConditionList>
 		</Action>
-		<Action sr="act9" ve="7">
-			<code>37</code>
-			<coll>false</coll>
-			<ConditionList sr="if">
-				<bool0>Or</bool0>
-				<Condition sr="c0" ve="3">
-					<lhs>%AAB_Latitude</lhs>
-					<op>13</op>
-					<rhs></rhs>
-				</Condition>
-				<Condition sr="c1" ve="3">
-					<lhs>%AAB_Longitude</lhs>
-					<op>13</op>
-					<rhs></rhs>
-				</Condition>
-			</ConditionList>
-		</Action>
-		<Action sr="act90" ve="7">
+		<Action sr="act91" ve="7">
 			<code>38</code>
 		</Action>
-		<Action sr="act91" ve="7">
+		<Action sr="act92" ve="7">
 			<code>548</code>
 			<Str sr="arg0" ve="3">Modifier: %modifier | Scale: %AAB_ScaleDynamic | Progress: %progress</Str>
 			<Int sr="arg1" val="1"/>
