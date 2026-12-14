@@ -50,9 +50,10 @@
 	<Profile sr="prof59" ve="2">
 		<cdate>1784028916074</cdate>
 		<clp>true</clp>
-		<edate>1792390354954</edate>
+		<edate>1796844678839</edate>
 		<flags>8</flags>
 		<id>59</id>
+		<limit>true</limit>
 		<mid0>60</mid0>
 		<nme>Intent Receiver</nme>
 		<Event sr="con0" ve="2">
@@ -195,9 +196,10 @@
 	<Profile sr="prof756" ve="2">
 		<cdate>1772804411681</cdate>
 		<clp>true</clp>
-		<edate>1792390352435</edate>
+		<edate>1796844681821</edate>
 		<flags>8</flags>
 		<id>756</id>
+		<limit>true</limit>
 		<mid0>567</mid0>
 		<nme>Repost Paused Notification</nme>
 		<State sr="con0" ve="2">
@@ -279,6 +281,7 @@
 	</Profile>
 	<Profile sr="prof758" ve="2">
 		<cdate>1772804411683</cdate>
+		<clp>true</clp>
 		<edate>1794644180835</edate>
 		<flags>40</flags>
 		<id>758</id>
@@ -391,7 +394,7 @@
 	<Profile sr="prof759" ve="2">
 		<cdate>1772804411683</cdate>
 		<clp>true</clp>
-		<edate>1792076723437</edate>
+		<edate>1796816716821</edate>
 		<flags>8</flags>
 		<id>759</id>
 		<limit>true</limit>
@@ -405,6 +408,16 @@
 		<State sr="con1" ve="2">
 			<code>123</code>
 			<Int sr="arg0" val="1"/>
+		</State>
+		<State sr="con2" ve="2">
+			<code>165</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%AAB_ProxEnabled</lhs>
+					<op>3</op>
+					<rhs>Off</rhs>
+				</Condition>
+			</ConditionList>
 		</State>
 	</Profile>
 	<Profile sr="prof760" ve="2">
@@ -597,7 +610,7 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 	<Profile sr="prof764" ve="2">
 		<cdate>1772804411687</cdate>
 		<clp>true</clp>
-		<edate>1792390349321</edate>
+		<edate>1796844680243</edate>
 		<flags>8</flags>
 		<id>764</id>
 		<limit>true</limit>
@@ -825,9 +838,10 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 		<cdate>1772804411690</cdate>
 		<cldm>15</cldm>
 		<clp>true</clp>
-		<edate>1795467122496</edate>
+		<edate>1796844676831</edate>
 		<flags>8</flags>
 		<id>769</id>
+		<limit>true</limit>
 		<mid0>528</mid0>
 		<nme>Panic (Reset)</nme>
 		<pri>15</pri>
@@ -881,9 +895,9 @@ Unique package name for the app&lt;/_array_net.dinglisch.android.tasker.RELEVANT
 		<clr>4285625406</clr>
 		<id>b3d0ae31-4c7c-4c5b-91f9-1ff7a4655494</id>
 		<name>Advanced Auto Brightness V3.4</name>
-		<pids>753,754,756,757,759,760,761,762,763,764,769,765,766,767,768,8,59,758,755,107</pids>
-		<scenes>AAB Alpha Graph,AAB Superdimming Settings,AAB Circadian Dimming Graph,AAB Profile,AAB Brightness Graph,AAB Reactivity Settings,AAB Taper Graph,AAB About,AAB Color Filter,AAB Experiment Settings,AAB Misc Settings,AAB Reactivity Graph,AAB Brightness Settings,AAB Menu,AAB Experiment Graph,AAB Power Draw Graph,AAB Chart.Js License,AAB Dimming Graph,AAB User Guide,AAB Debug Scene,AAB Privileged Scene,AAB Hand-off Scene</scenes>
-		<tids>378,379,380,381,382,401,512,524,535,540,541,542,543,545,546,547,548,549,552,553,554,555,556,557,558,559,560,561,562,563,564,565,566,569,570,571,575,576,577,578,579,580,581,583,584,585,586,587,588,589,601,619,620,624,634,635,636,638,639,640,641,643,644,645,646,647,648,649,650,652,653,654,655,657,659,663,692,700,703,705,707,622,623,625,626,628,629,630,631,633,38,105,43,26,60,66,90,592,706,567,39,656,81,91,69,67,528,72,80,82,87,88,89,99,98,661,696,698,544,97,551,102,637,582,101,618,103,104,749,421,750,511,384,687,610,662,606,533,68,719,714,729,748,529,744,536,694,680,689,751,395,681,746,490,492,521,517,609,731,683,409,595,602,669,539,462,591,685,390,678,688,721,664,743,604,732,509,752,674,538,465,617,738,500,671,523,514,709,615,407,522,695,702,734,613,660,704,736,520,658,686,611,568,391,722,697,403,473,735,466,594,526,593,740,383,596,519,701,733,505,708,728,742,608,666,412,684,534,730,690,713,741,605,675,481,724,598,603,691,417,597,693,727,720,516,699,711,632,718,508,396,725,616,506,710,676,537,737,621,525,739,726,607,397,667,530,493,723,386,599,513,717,590,672,715,515,100,651,531,527,510,682,716,679,411,406,665,712,612,600,405,402,677,614,670,747,532,550</tids>
+		<pids>753,754,756,757,760,761,762,763,764,769,765,766,767,768,8,59,758,755,107,759</pids>
+		<scenes>AAB Alpha Graph,AAB Superdimming Settings,AAB Circadian Dimming Graph,AAB Profile,AAB Brightness Graph,AAB Reactivity Settings,AAB Taper Graph,AAB About,AAB Color Filter,AAB Experiment Settings,AAB Misc Settings,AAB Reactivity Graph,AAB Brightness Settings,AAB Menu,AAB Experiment Graph,AAB Power Draw Graph,AAB Chart.Js License,AAB Dimming Graph,AAB User Guide,AAB Privileged Scene,AAB Hand-off Scene,AAB Debug Scene</scenes>
+		<tids>378,379,380,381,382,401,512,524,535,540,541,542,543,545,546,547,548,549,552,553,554,555,556,557,558,559,560,561,562,563,564,565,566,569,570,571,575,576,577,578,579,580,581,583,584,585,586,587,588,589,601,619,620,624,634,635,636,638,639,640,641,643,644,645,646,647,648,649,650,652,653,654,655,657,659,663,692,700,703,705,707,622,623,625,626,628,629,630,631,633,38,105,43,26,60,66,90,592,706,567,39,656,81,91,69,67,528,72,80,82,87,88,89,99,98,661,696,698,544,97,102,637,582,101,618,103,104,551,108,713,412,407,690,473,509,669,728,721,737,402,610,712,747,596,608,536,709,735,384,714,729,686,602,100,689,609,520,722,510,421,411,744,611,523,695,726,701,409,68,688,730,740,742,525,516,743,664,671,748,723,677,708,492,687,599,590,666,605,716,746,691,617,539,603,500,531,681,521,386,395,383,604,683,685,462,675,739,595,537,751,684,607,734,678,390,665,514,616,725,597,526,736,606,718,391,682,658,614,517,733,621,519,731,508,598,506,720,697,466,534,522,600,651,612,417,396,591,529,693,481,727,594,397,680,465,741,667,568,711,593,672,719,660,749,710,615,704,632,752,505,715,403,679,490,670,662,515,527,405,750,493,699,530,538,724,406,702,694,717,674,676,613,533,732,511,738,513,532,550</tids>
 		<tsort>Alpha</tsort>
 		<Kid sr="Kid">
 			<eperm0>android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</eperm0>
@@ -2841,7 +2855,7 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
 	</Scene>
 	<Scene sr="sceneAAB Debug Scene">
 		<cdate>1750439706851</cdate>
-		<edate>1794644386899</edate>
+		<edate>1796821634037</edate>
 		<heightLand>1216</heightLand>
 		<heightPort>2944</heightPort>
 		<nme>AAB Debug Scene</nme>
@@ -3006,7 +3020,22 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
         &lt;div class="row"&gt;&lt;span class="label"&gt;Manual Override&lt;/span&gt;&lt;span class="value" id="override-status"&gt;&lt;/span&gt;&lt;/div&gt;
         &lt;div class="row"&gt;&lt;span class="label"&gt;Animation&lt;/span&gt;&lt;span class="value" id="animation-status"&gt;&lt;/span&gt;&lt;/div&gt;
         &lt;div class="row"&gt;&lt;span class="label"&gt;Reactivity Cooldown&lt;/span&gt;&lt;span class="value" id="cooldown-status"&gt;&lt;/span&gt;&lt;/div&gt;
-        &lt;div class="row"&gt;&lt;span class="label"&gt;Proximity&lt;/span&gt;&lt;span class="value"&gt;%AAB_Proximity&lt;/span&gt;&lt;/div&gt;
+        &lt;div class="row"&gt;
+            &lt;div style="display: flex; align-items: center;"&gt;
+                &lt;span class="label"&gt;Proximity&lt;/span&gt;
+                &lt;button class="info-btn" onclick="toggleInfo('prox-info')" aria-label="Information"&gt;ⓘ&lt;/button&gt;
+            &lt;/div&gt;
+            &lt;div style="display: flex; align-items: center; gap: 12px;"&gt;
+                &lt;span class="value"&gt;%AAB_Proximity&lt;/span&gt;
+                &lt;label class="switch"&gt;
+                    &lt;input type="checkbox" id="prox-toggle" onchange="updateProxEnabled(this.checked)" aria-label="Toggle proximity sensor"&gt;
+                    &lt;span class="switch-slider"&gt;&lt;/span&gt;
+                &lt;/label&gt;
+            &lt;/div&gt;
+            &lt;div id="prox-info" class="info-box"&gt;
+                The proximity sensor slows down brightness changes while the sensor is covered and keeps the panic gesture from firing in a pocket. Only disable this if wake word detection (e.g. 'Hey Google') does not work while the screen is on.
+            &lt;/div&gt;
+        &lt;/div&gt;
     &lt;/div&gt;
 
     &lt;div class="section-header"&gt;Dimming Engine&lt;/div&gt;
@@ -3537,6 +3566,12 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
         showGlobalFlash("Plugged In Only set to " + val);
     }
 
+    function updateProxEnabled(isChecked) {
+        const val = isChecked ? 'On' : 'Off';
+        if(typeof performTask === 'function') performTask('_ToggleProx', 10, val);
+        showGlobalFlash("Proximity set to " + val);
+    }
+
     function updateDebugLevel(val) {
         if(typeof performTask === 'function') performTask('_SetDebugLevel', 10, val);
         showGlobalFlash("Debug Level set to " + val);
@@ -3631,10 +3666,16 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
         let AAB_ForceDark = false;
         let AAB_ExternalControl = false;
         let AAB_PanicPlugged = false;
+        let AAB_ProxEnabled = true;
 
         if (typeof global === 'function') {
             AAB_ExternalControl = (global('AAB_ExternalControl') === 'true');
             AAB_PanicPlugged = (global('AAB_PanicPlugged') === 'true');
+
+            const proxRaw = injected(global('AAB_ProxEnabled'));
+            AAB_ProxEnabled = proxRaw === null
+                ? true
+                : (proxRaw.toLowerCase() !== 'off' &amp;&amp; proxRaw.toLowerCase() !== 'false' &amp;&amp; proxRaw !== '0');
 
             const priv = global('AAB_Privilege');
             if (priv !== undefined &amp;&amp; priv !== null &amp;&amp; priv !== '') {
@@ -3644,6 +3685,11 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
             // Fallback for direct web screen HTML rendering
             AAB_ExternalControl = '%AAB_ExternalControl' === 'true';
             AAB_PanicPlugged = '%AAB_PanicPlugged' === 'true';
+
+            const proxRaw = injected('%AAB_ProxEnabled');
+            AAB_ProxEnabled = proxRaw === null
+                ? true
+                : (proxRaw.toLowerCase() !== 'off' &amp;&amp; proxRaw.toLowerCase() !== 'false' &amp;&amp; proxRaw !== '0');
         }
 
         /*
@@ -3676,6 +3722,12 @@ If a configuration makes the display unusable, &lt;strong&gt;shake the device ve
 
         // 3. MAIN LOGIC
         try {
+            // Setup Proximity Toggle State
+            const proxToggle = document.getElementById('prox-toggle');
+            if (proxToggle) {
+                proxToggle.checked = AAB_ProxEnabled;
+            }
+
             // Setup Allow External Control Toggle State
             const intentToggle = document.getElementById('intent-toggle');
             if (intentToggle) {
@@ -16873,6 +16925,140 @@ Output resulting from the command. May be empty.&lt;/_array_net.dinglisch.androi
 			<code>38</code>
 		</Action>
 	</Task>
+	<Task sr="task108">
+		<cdate>1796800540442</cdate>
+		<edate>1796800881634</edate>
+		<id>108</id>
+		<nme>_ToggleProx</nme>
+		<Action sr="act0" ve="7">
+			<code>137</code>
+			<Int sr="arg0" val="0"/>
+			<Str sr="arg1" ve="3"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%par1</lhs>
+					<op>13</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%par1</lhs>
+					<op>2</op>
+					<rhs>On</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act10" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">Set Initial Brightness (Java) V3</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act11" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act12" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%AAB_ProxEnabled</Str>
+			<Str sr="arg1" ve="3">On</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act3" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<bool0>And</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%AAB_Service</lhs>
+					<op>2</op>
+					<rhs>On</rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%AAB_Manual_Override</lhs>
+					<op>3</op>
+					<rhs>true</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act4" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">Set Initial Brightness (Java) V3</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act5" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act6" ve="7">
+			<code>43</code>
+		</Action>
+		<Action sr="act7" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%AAB_ProxEnabled</Str>
+			<Str sr="arg1" ve="3">Off</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act8" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%AAB_Proximity</Str>
+			<Str sr="arg1" ve="3">far</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act9" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<bool0>And</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%AAB_Service</lhs>
+					<op>2</op>
+					<rhs>On</rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%AAB_Manual_Override</lhs>
+					<op>3</op>
+					<rhs>true</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+	</Task>
 	<Task sr="task26">
 		<cdate>1772885585520</cdate>
 		<edate>1777296357536</edate>
@@ -22840,7 +23026,7 @@ return shouldStop;</Str>
 	</Task>
 	<Task sr="task535">
 		<cdate>1749734284408</cdate>
-		<edate>1791090726555</edate>
+		<edate>1796800729023</edate>
 		<id>535</id>
 		<nme>Lux Smoothing (Java)</nme>
 		<pri>100</pri>
@@ -23576,7 +23762,7 @@ tasker.setVariable("AAB_Throttle", String.valueOf(aabThrottle));</Str>
 	</Task>
 	<Task sr="task544">
 		<cdate>1749731158782</cdate>
-		<edate>1792173062851</edate>
+		<edate>1796800691667</edate>
 		<id>544</id>
 		<nme>Evaluate Light Change (Java) V2</nme>
 		<pri>100</pri>
@@ -25041,7 +25227,7 @@ tasker.setVariable("sim_calc_dusk", String.valueOf(sim_calc_dusk));</Str>
 	</Task>
 	<Task sr="task551">
 		<cdate>1745400000000</cdate>
-		<edate>1792075327437</edate>
+		<edate>1796800803542</edate>
 		<id>551</id>
 		<nme>_QSToggleAABService V2</nme>
 		<pri>100</pri>
@@ -25961,7 +26147,7 @@ tasker.setVariable("sim_calc_dusk", String.valueOf(sim_calc_dusk));</Str>
 	</Task>
 	<Task sr="task554">
 		<cdate>1750188857913</cdate>
-		<edate>1792430781449</edate>
+		<edate>1796800641806</edate>
 		<id>554</id>
 		<nme>Process Sensor Event (Java)</nme>
 		<pri>8</pri>
@@ -34111,7 +34297,7 @@ PWM exponent should be set around 2.2 (range: 0.2 and 3.5).</Str>
 	</Task>
 	<Task sr="task618">
 		<cdate>1749848387367</cdate>
-		<edate>1792134137400</edate>
+		<edate>1796801027992</edate>
 		<id>618</id>
 		<nme>Set Initial Brightness (Java) V3</nme>
 		<pri>8</pri>
